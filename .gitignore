@@ -1,0 +1,5 @@
+.build/
+.DS_Store
+*.sqlite
+reports/*.log
+reports/check-selected.md
