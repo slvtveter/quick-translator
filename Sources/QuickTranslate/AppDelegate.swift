@@ -15,6 +15,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         let args = CommandLine.arguments
+        if let index = args.firstIndex(of: "--selection-check"), index + 1 < args.count {
+            let path = args[index + 1]
+            Task { @MainActor in
+                let before = NSPasteboard.general.string(forType: .string) ?? "-"
+                let app = NSWorkspace.shared.frontmostApplication
+                let ax = app.flatMap { SelectionReader.viaAccessibility(pid: $0.processIdentifier) }
+                let full = await SelectionReader.read()
+                let after = NSPasteboard.general.string(forType: .string) ?? "-"
+                let report = "frontmost: \(app?.localizedName ?? "-")\nax: \(ax ?? "nil")\nread: \(full ?? "nil")\nclipboard before: \(before)\nclipboard after: \(after)\n"
+                try? report.write(toFile: path, atomically: true, encoding: .utf8)
+                NSApp.terminate(nil)
+            }
+            return
+        }
         if let index = args.firstIndex(of: "--trust-check"), index + 1 < args.count {
             try? "accessibility trusted: \(ModifierTap.isTrusted)\n".write(toFile: args[index + 1], atomically: true, encoding: .utf8)
             NSApp.terminate(nil)
@@ -148,13 +162,27 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     // MARK: - Показ и скрытие
 
     func toggle() {
-        panel.isVisible ? hide() : show()
+        panel.isVisible ? hide() : showWithSelection()
     }
 
     func show() {
         model.willShow()
         if !panel.isVisible { panel.positionOnActiveScreen() }
         present()
+    }
+
+    /// По горячей клавише: сначала забираем выделение из активного приложения, пока оно ещё активно.
+    private var showingTask: Task<Void, Never>?
+
+    func showWithSelection() {
+        guard showingTask == nil else { return }
+        showingTask = Task { @MainActor in
+            let selection = await SelectionReader.read()
+            model.willShow(selection: selection)
+            if !panel.isVisible { panel.positionOnActiveScreen() }
+            present()
+            showingTask = nil
+        }
     }
 
     private func showLibrary(_ tab: AppModel.LibraryTab) {

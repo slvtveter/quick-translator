@@ -94,10 +94,17 @@ final class AppModel: ObservableObject {
 
     // MARK: - Показ окна
 
-    func willShow() {
+    /// Приоритет: выделенный текст в другом приложении, затем свежескопированный.
+    func willShow(selection: String? = nil) {
         screen = .translate
         let pasteboard = NSPasteboard.general
-        if pasteboard.changeCount != lastPasteboardChange {
+        if let selection {
+            lastPasteboardChange = pasteboard.changeCount
+            if selection != input {
+                input = selection
+                translateNow()
+            }
+        } else if pasteboard.changeCount != lastPasteboardChange {
             lastPasteboardChange = pasteboard.changeCount
             if let text = pasteboard.string(forType: .string)?.trimmingCharacters(in: .whitespacesAndNewlines),
                !text.isEmpty, text.count <= 200, text != input {
