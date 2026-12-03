@@ -14,7 +14,7 @@ import TranslatorCore
 let args = Array(CommandLine.arguments.dropFirst())
 
 func printResult(_ r: TranslationResult) {
-    print("[\(r.provider)] \(r.direction.label)  \(r.source) → \(r.translation)")
+    print("[\(r.model ?? r.provider)] \(r.direction.label)  \(r.source) → \(r.translation)")
     if let c = r.corrected { print("  исправлено: \(c)") }
     if let t = r.transcription { print("  транскрипция: \(t)") }
     if let p = r.partOfSpeech { print("  часть речи: \(p)") }
@@ -89,7 +89,8 @@ func bench(limit: Int, only: Set<String> = []) async throws {
     let cases = only.isEmpty ? Array(all.prefix(limit)) : all.filter { only.contains($0.input) }
     let translator = Translator(store: nil, retries: 3, useFallback: false, maxRateLimitWait: 65)
     let concurrency = 3
-    let pacer = Pacer(interval: 4.3)
+    let pace = Double(ProcessInfo.processInfo.environment["QT_PACE"] ?? "") ?? 4.3
+    let pacer = Pacer(interval: pace)
     var outcomes: [Int: Outcome] = [:]
     let started = Date()
 
@@ -115,7 +116,7 @@ func bench(limit: Int, only: Set<String> = []) async throws {
         while let (index, outcome) = try await group.next() {
             outcomes[index] = outcome
             let mark = outcome.failures.isEmpty ? "OK  " : "FAIL"
-            let line = outcome.result.map { "\($0.source) → \($0.translation)" } ?? outcome.testCase.input
+            let line = outcome.result.map { "\($0.source) → \($0.translation)  [\($0.model ?? $0.provider)]" } ?? outcome.testCase.input
             print(String(format: "%@ %5.2fs  %@", mark, outcome.seconds, line))
             for f in outcome.failures { print("       ✗ \(f)") }
             addNext()
@@ -129,9 +130,12 @@ func bench(limit: Int, only: Set<String> = []) async throws {
     let p90 = times.isEmpty ? 0 : times[min(times.count - 1, Int(Double(times.count) * 0.9))]
     let examplesTotal = ordered.compactMap { $0.result?.examples.count }.reduce(0, +)
     let warnings = ordered.flatMap(\.warnings)
+    let byModel = Dictionary(grouping: ordered.compactMap { $0.result?.model ?? $0.result?.provider }, by: { $0 })
+        .map { "\($0.key): \($0.value.count)" }.sorted().joined(separator: ", ")
+    let wall = Date().timeIntervalSince(started)
 
     var report = "# Проверка QuickTranslate — \(ISO8601DateFormatter().string(from: started))\n\n"
-    report += "Модель: \(GeminiClient.defaultModel). Слов: \(ordered.count). Прошло: \(passed.count). "
+    report += "Модели: \(byModel). Всего заняло \(Int(wall / 60)) мин \(Int(wall) % 60) с. Слов: \(ordered.count). Прошло: \(passed.count). "
     report += String(format: "Медиана ответа: %.2f с, 90-й перцентиль: %.2f с. Примеров всего: %d. Предупреждений: %d.\n\n", median, p90, examplesTotal, warnings.count)
     for o in ordered {
         let status = o.failures.isEmpty ? "✅" : "❌"
@@ -140,7 +144,7 @@ func bench(limit: Int, only: Set<String> = []) async throws {
             continue
         }
         report += "## \(status) \(r.source) → \(r.translation)\n\n"
-        report += "\(r.direction.label) · \(r.transcription ?? "—") · \(r.partOfSpeech ?? "—") · \(String(format: "%.2f", o.seconds)) с\n\n"
+        report += "\(r.model ?? r.provider) · \(r.direction.label) · \(r.transcription ?? "—") · \(r.partOfSpeech ?? "—") · \(String(format: "%.2f", o.seconds)) с\n\n"
         if !r.alternatives.isEmpty { report += "Варианты: \(r.alternatives.joined(separator: ", "))\n\n" }
         for e in r.examples { report += "- \(e.en) — \(e.ru)\n" }
         for f in o.failures { report += "- ✗ \(f)\n" }
@@ -153,7 +157,8 @@ func bench(limit: Int, only: Set<String> = []) async throws {
     let reportURL = reportsDir.appendingPathComponent(only.isEmpty ? "check-100.md" : "check-selected.md")
     try report.write(to: reportURL, atomically: true, encoding: .utf8)
 
-    print("\nИтог: \(passed.count)/\(ordered.count) прошли, медиана \(String(format: "%.2f", median)) с, p90 \(String(format: "%.2f", p90)) с, примеров \(examplesTotal), предупреждений \(warnings.count)")
+    print("\nМодели: \(byModel). Всего: \(Int(wall / 60)) мин \(Int(wall) % 60) с")
+    print("Итог: \(passed.count)/\(ordered.count) прошли, медиана \(String(format: "%.2f", median)) с, p90 \(String(format: "%.2f", p90)) с, примеров \(examplesTotal), предупреждений \(warnings.count)")
     for w in Set(warnings).sorted() { print("  ⚠︎ \(w)") }
     print("Отчёт: \(reportURL.path)")
     if passed.count != ordered.count { exit(1) }
@@ -240,8 +245,8 @@ switch args.first {
 case "word":
     let text = args.dropFirst().joined(separator: " ")
     let t0 = Date()
-    let model = ProcessInfo.processInfo.environment["QT_MODEL"] ?? GeminiClient.defaultModel
-    let r = try await Translator(store: nil, model: model, useFallback: false).translate(text)
+    let models = ProcessInfo.processInfo.environment["QT_MODEL"].map { [$0] } ?? Translator.defaultModels
+    let r = try await Translator(store: nil, models: models, useFallback: false).translate(text)
     printResult(r)
     print(String(format: "время: %.2f с", Date().timeIntervalSince(t0)))
 case "store":

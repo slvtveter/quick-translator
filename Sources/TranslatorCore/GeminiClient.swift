@@ -97,7 +97,7 @@ public struct GeminiClient: Sendable {
         guard status == 200 else {
             let message = Self.errorMessage(from: data)
             if status == 429 {
-                throw TranslateError.rateLimited(retryAfter: Self.retryDelay(in: message) ?? 30)
+                throw TranslateError.rateLimited(retryAfter: ModelCooldown.retryDelay(in: message) ?? 60)
             }
             throw TranslateError.http(status, message)
         }
@@ -144,14 +144,7 @@ public struct GeminiClient: Sendable {
             },
             examples: Array(examples.prefix(3)),
             provider: "gemini"
-        )
-    }
-
-    /// Из текста «Please retry in 36.39s.» достаём число секунд.
-    static func retryDelay(in message: String) -> TimeInterval? {
-        guard let range = message.range(of: #"retry in ([0-9.]+)s"#, options: .regularExpression) else { return nil }
-        let number = message[range].dropFirst("retry in ".count).dropLast()
-        return TimeInterval(number)
+        ).with(model: model)
     }
 
     static func errorMessage(from data: Data) -> String {
@@ -161,5 +154,13 @@ public struct GeminiClient: Sendable {
             return message
         }
         return String(decoding: data.prefix(200), as: UTF8.self)
+    }
+}
+
+extension TranslationResult {
+    func with(model: String) -> TranslationResult {
+        var copy = self
+        copy.model = model
+        return copy
     }
 }

@@ -1,1004 +1,1013 @@
-# Проверка QuickTranslate — 2026-12-02T16:46:44Z
+# Проверка QuickTranslate — 2026-12-03T01:03:31Z
 
-Модель: gemini-3.5-flash-lite. Слов: 100. Прошло: 99. Медиана ответа: 1.25 с, 90-й перцентиль: 1.71 с. Примеров всего: 300. Предупреждений: 3.
+Модели: gemini-3-flash-preview: 16, gemini-3.1-flash-lite: 81, gemini-3.5-flash-lite: 1, gemma-4-26b-a4b-it: 2. Всего заняло 8 мин 43 с. Слов: 100. Прошло: 99. Медиана ответа: 1.45 с, 90-й перцентиль: 5.43 с. Примеров всего: 300. Предупреждений: 10.
 
 ## ✅ cat → кошка
 
-EN → RU · /kæt/ · существительное · 3.67 с
+gemini-3.1-flash-lite · EN → RU · /kæt/ · существительное · 1.18 с
 
-Варианты: кот, котик, киска
+Варианты: кот, котик
 
 - The cat is sleeping on the sofa. — Кошка спит на диване.
-- She feeds her cat twice a day. — Она кормит своего кота дважды в день.
-- A stray cat came to our porch. — Бродячий кот пришел на наше крыльцо.
+- She has a black cat. — У неё есть чёрный кот.
+- The cat chased the mouse. — Кошка погналась за мышью.
 
-## ✅ run → бежать
+## ✅ run → бегать
 
-EN → RU · /rʌn/ · глагол · 1.38 с
+gemini-3.5-flash-lite · EN → RU · /rʌn/ · глагол · 1.24 с
 
 Варианты: управлять, пробег, течь, выдвигаться
 
-- I like to run in the park every morning. — Мне нравится бегать в парке каждое утро.
-- Can you run this software on your computer? — Ты можешь запустить эту программу на своем компьютере?
-- We are starting to run out of time. — У нас начинает заканчиваться время.
+- I like to run in the park every morning. — Я люблю бегать в парке каждое утро.
+- She runs a successful business downtown. — Она управляет успешным бизнесом в центре города.
+- The river runs through the valley. — Река протекает через долину.
 
 ## ✅ bother → беспокоить
 
-EN → RU · /ˈbɒðə/ · глагол · 1.10 с
+gemini-3-flash-preview · EN → RU · /ˈbɒðə/ · глагол · 11.42 с
 
-Варианты: надоедать, волноваться, хлопотать, беспокойство
+Варианты: утруждать себя, надоедать, хлопоты, волноваться
 
-- Sorry to bother you with this question. — Извините, что беспокою вас этим вопросом.
-- Don't bother locking the door. — Не утруждайте себя запиранием двери.
-- Noise doesn't seem to bother him. — Шум, кажется, его не беспокоит.
+- I'm sorry to bother you, but could you help me? — Извините, что беспокою вас, но не могли бы вы мне помочь?
+- Don't bother to cook dinner tonight, let's eat out. — Не утруждайся готовкой ужина сегодня, давай поедим где-нибудь.
+- It doesn't bother me at all. — Меня это совсем не беспокоит.
 
 ## ✅ house → дом
 
-EN → RU · /haʊs/ · существительное · 1.08 с
+gemini-3.1-flash-lite · EN → RU · /haʊs/ · существительное · 2.09 с
 
-Варианты: здание, палата, фирма, домашние
+Варианты: жилище, здание, фирма, палата
 
-- They live in a large brick house. — Они живут в большом кирпичном доме.
-- We bought a new house last year. — Мы купили новый дом в прошлом году.
-- The whole house was cleaned before the guests arrived. — Весь дом был убран до прихода гостей.
+- They live in a big house. — Они живут в большом доме.
+- He left the house early. — Он рано вышел из дома.
+- The house was built in 1990. — Этот дом был построен в 1990 году.
 
 ## ✅ apple → яблоко
 
-EN → RU · /ˈæp.əl/ · существительное · 1.79 с
+gemini-3-flash-preview · EN → RU · /ˈæp.əl/ · существительное · 1.26 с
 
-Варианты: яблонька
+Варианты: яблоня, чепуха, ерунда
 
-- She ate a juicy red apple. — Она съела сочное красное яблоко.
-- An apple a day keeps the doctor away. — По яблоку в день — и врач не нужен.
-- He cut the apple into four pieces. — Он разрезал яблоко на четыре части.
+- She ate a red apple for breakfast. — Она съела красное яблоко на завтрак.
+- The apple doesn't fall far from the tree. — Яблоко от яблони недалеко падает.
+- He is the apple of my eye. — Он — мой любимчик.
 
 ## ✅ beautiful → красивый
 
-EN → RU · /ˈbjuːtɪfl/ · прилагательное · 1.04 с
+gemini-3-flash-preview · EN → RU · /ˈbjuːtɪf(ə)l/ · прилагательное · 1.21 с
 
-Варианты: прекрасный, живописный, великолепный, привлекательный
+Варианты: прекрасный, замечательный, великолепный, чудный
 
-- She wore a beautiful dress to the party. — Она надел красивое платье на вечеринку.
-- We watched a beautiful sunset over the ocean. — Мы наблюдали прекрасный закат над океаном.
-- It is a beautiful day for a walk. — Это прекрасный день для прогулки.
+- She wore a beautiful dress to the party. — Она надела на вечеринку красивое платье.
+- What a beautiful day for a walk! — Какой прекрасный день для прогулки!
+- The sunset over the ocean was truly beautiful. — Закат над океаном был поистине великолепным.
 
 ## ✅ grateful → благодарный
 
-EN → RU · /ˈɡreɪtfʊl/ · прилагательное · 1.07 с
+gemini-3-flash-preview · EN → RU · /ˈɡreɪtfəl/ · прилагательное · 1.44 с
 
-Варианты: признательный
+Варианты: признательный, довольный
 
-- I am truly grateful for your help. — Я искренне благодарен вам за помощь.
-- She was grateful that the meeting was over. — Она была признательна, что встреча закончилась.
-- We are grateful to all the volunteers. — Мы благодарны всем волонтерам.
+- I am extremely grateful for all your help. — Я чрезвычайно благодарен за всю вашу помощь.
+- She gave him a grateful smile. — Она одарила его благодарной улыбкой.
+- We are grateful to have such wonderful friends. — Мы признательны за то, что у нас есть такие замечательные друзья.
 
 ## ✅ however → однако
 
-EN → RU · /haʊˈevə(r)/ · наречие · 1.17 с
+gemini-3-flash-preview · EN → RU · /haʊˈevə/ · союз, наречие · 1.38 с
 
-Варианты: тем не менее, впрочем, как бы то ни было
+Варианты: тем не менее, как бы ни, впрочем, несмотря на это
 
-- She was tired; however, she kept working. — Она устала, однако продолжала работать.
-- However you look at it, it's a big problem. — Как ни посмотри, это большая проблема.
-- The weather was cold; however, we enjoyed the walk. — Погода была холодной, тем не менее прогулка нам понравилась.
+- He was feeling ill; however, he went to work. — Он чувствовал себя больным, однако пошел на работу.
+- However you look at it, it's a difficult situation. — Как ни посмотри, это сложная ситуация.
+- You can dress however you like for the party. — Ты можешь одеться на вечеринку как угодно.
 
 ## ✅ reliable → надежный
 
-EN → RU · /rɪˈlaɪəbl/ · прилагательное · 1.42 с
+gemini-3-flash-preview · EN → RU · /rɪˈlaɪəbl/ · прилагательное · 1.32 с
 
-Варианты: достоверный, проверенный, безотказный, верный
+Варианты: достоверный, верный, проверенный, безотказный
 
-- We need a reliable car for the long trip. — Нам нужен надежный автомобиль для длительной поездки.
-- She is a very reliable employee. — Она очень надежный сотрудник.
-- Is this a reliable source of information? — Это достоверный источник информации?
+- He is a very reliable person you can count on. — Он очень надежный человек, на которого можно положиться.
+- We need a reliable source of information for our report. — Нам нужен достоверный источник информации для нашего отчета.
+- This old car is still surprisingly reliable in winter. — Эта старая машина все еще удивительно надежна зимой.
 
 ## ✅ improve → улучшать
 
-EN → RU · /ɪmˈpruːv/ · глагол · 1.25 с
+gemini-3-flash-preview · EN → RU · /ɪmˈpruːv/ · глагол · 2.87 с
 
-Варианты: совершенствовать, повышать, исправлять, поправляться
+Варианты: совершенствовать, повышать, налаживаться, исправлять
 
-- I need to improve my English. — Мне нужно улучшить свой английский.
-- The weather is beginning to improve. — Погода начинает улучшаться.
-- We must improve our service quality. — Мы должны повысить качество нашего обслуживания.
+- We need to improve our communication skills. — Нам нужно улучшить наши навыки общения.
+- The weather is expected to improve tomorrow. — Ожидается, что завтра погода наладится.
+- He is working hard to improve his English. — Он усердно работает над тем, чтобы подтянуть свой английский.
 
 ## ✅ achieve → достигать
 
-EN → RU · /əˈtʃiːv/ · глагол · 1.30 с
+gemini-3-flash-preview · EN → RU · /əˈtʃiːv/ · глагол · 2.46 с
 
-Варианты: добиваться, получать, выполнять, успевать
+Варианты: добиваться, выполнять, успешно справляться, реализовать
 
-- Hard work helps you achieve your goals. — Труд помогает достигать ваших целей.
-- She worked hard to achieve success. — Она упорно работала, чтобы добиться успеха.
-- They managed to achieve great results. — Им удалось достичь отличных результатов.
+- She worked hard to achieve her goals. — Она усердно работала, чтобы достичь своих целей.
+- They finally achieved a breakthrough in the research. — Они наконец добились прорыва в исследовании.
+- It is difficult to achieve a perfect balance. — Трудно достичь идеального баланса.
 
 ## ✅ knowledge → знание
 
-EN → RU · /ˈnɒlɪdʒ/ · существительное · 0.98 с
+gemini-3.1-flash-lite · EN → RU · /ˈnɒlɪdʒ/ · существительное · 1.55 с
 
-Варианты: эрудиция, познания, осведомленность
+Варианты: осведомленность, эрудиция, познания
 
-- She has a good knowledge of physics. — У нее хорошие знания по физике.
 - Knowledge is power. — Знание — сила.
-- The job requires a knowledge of French. — Эта работа требует знания французского языка.
+- He has a deep knowledge of history. — Он обладает глубокими знаниями по истории.
+- She has no knowledge of this matter. — Она ничего не знает об этом деле.
 
 ## ✅ weather → погода
 
-EN → RU · /ˈweðə(r)/ · существительное · 1.79 с
+gemini-3.1-flash-lite · EN → RU · /ˈweðə/ · существительное · 2.42 с
 
-Варианты: метеоусловия, выдерживать, переживать, атмосферный
+Варианты: метеоусловия, выдерживать, переживать
 
-- The weather is very cold today. — Сегодня очень холодная погода.
-- We stayed indoors because of the bad weather. — Мы остались дома из-за плохой погоды.
-- What is the weather forecast for tomorrow? — Какой прогноз погоды на завтра?
+- The weather is beautiful today. — Сегодня прекрасная погода.
+- We had bad weather during our trip. — У нас была плохая погода во время поездки.
+- They weathered the storm successfully. — Они успешно пережили бурю.
 
 ## ✅ deadline → крайний срок
 
-EN → RU · /ˈded.laɪn/ · существительное · 1.21 с
+gemini-3.1-flash-lite · EN → RU · /ˈdedlaɪn/ · существительное · 1.49 с
 
 Варианты: срок сдачи, предельный срок, дедлайн
 
-- We have to finish this project before the deadline. — Мы должны закончить этот проект до наступления крайнего срока.
-- Can you meet this tight deadline? — Вы сможете уложиться в этот сжатый срок?
-- The deadline for applications is Friday. — Крайний срок подачи заявок — пятница.
+- The deadline for this project is Friday. — Крайний срок сдачи этого проекта — пятница.
+- I am working hard to meet the deadline. — Я усердно работаю, чтобы успеть к сроку.
+- We missed the deadline by two days. — Мы пропустили дедлайн на два дня.
 
-## ✅ journey → путешествие
+## ✅ journey → путешествие, поездка
 
-EN → RU · /ˈdʒɜːni/ · существительное · 1.77 с
+gemini-3-flash-preview · EN → RU · /ˈdʒɜːni/ · существительное · 11.31 с
 
-Варианты: поездка, путь, странствие
+Варианты: путь, странствие, вояж, переезд
 
-- It was a long journey across the mountains. — Это было долгим путешествием через горы.
-- Life is a journey, not a destination. — Жизнь — это путешествие, а не конечная цель.
-- They started their journey early in the morning. — Они начали свое путешествие рано утром.
+- It was a long journey across the country. — Это было долгое путешествие через всю страну.
+- I wish you a safe journey. — Желаю тебе безопасной поездки.
+- Life is a journey, not a destination. — Жизнь — это путь, а не пункт назначения.
 
 ## ✅ challenge → вызов
 
-EN → RU · /ˈtʃælɪndʒ/ · существительное · 1.79 с
+gemini-3.1-flash-lite · EN → RU · /ˈtʃælɪndʒ/ · существительное · 0.99 с
 
-Варианты: сложная задача, проблема, оспаривать, стимул
+Варианты: сложная задача, бросать вызов, спорить
 
-- Learning a new language is a great challenge. — Изучение нового языка — это отличная сложная задача.
-- She accepted the challenge with confidence. — Она уверенно приняла вызов.
-- We need to challenge the current assumptions. — Нам нужно оспорить текущие предположения.
+- This job is a real challenge. — Эта работа — настоящий вызов.
+- He challenged me to a race. — Он вызвал меня на гонку.
+- I challenge your decision. — Я оспариваю ваше решение.
 
 ## ✅ borrow → занимать
 
-EN → RU · /ˈbɒrəʊ/ · глагол · 1.80 с
+gemini-3.1-flash-lite · EN → RU · /ˈbɒrəʊ/ · глагол · 0.89 с
 
 Варианты: брать взаймы, одалживать, заимствовать
 
-- Can I borrow your pen for a minute? — Могу я одолжить твою ручку на минуту?
-- She had to borrow money from the bank to buy a car. — Ей пришлось занять деньги у банка, чтобы купить машину.
-- English likes to borrow words from other languages. — Английский язык любит заимствовать слова из других языков.
+- Can I borrow your pen? — Можно мне одолжить твою ручку?
+- He had to borrow money from the bank. — Ему пришлось занять денег в банке.
+- English often borrows words from other languages. — Английский язык часто заимствует слова из других языков.
 
 ## ✅ enough → достаточно
 
-EN → RU · /ɪˈnʌf/ · наречие · 1.43 с
+gemini-3-flash-preview · EN → RU · /ɪˈnʌf/ · наречие, прилагательное · 3.84 с
 
-Варианты: довольно, хватит, вполне, достаточное количество
+Варианты: довольно, хватит, достаточное количество
 
-- We have enough food for the party. — У нас достаточно еды для вечеринки.
-- She is old enough to travel alone. — Она достаточно взрослый человек, чтобы путешествовать одна.
-- Enough is enough; we must stop now. — Хватит значит хватит; мы должны остановиться сейчас.
+- I have had enough of your excuses. — С меня хватит твоих оправданий.
+- Is the water warm enough for you? — Вода для тебя достаточно теплая?
+- Surprisingly enough, he actually won the race. — Как ни странно, он действительно выиграл гонку.
 
-## ✅ whisper → шептать
+## ✅ whisper → шепот, шептать
 
-EN → RU · /ˈwɪspə/ · глагол · 1.29 с
+gemini-3-flash-preview · EN → RU · /ˈwɪspə/ · существительное, глагол · 1.40 с
 
-Варианты: шёпот, шелестеть, шептаться, журчать
+Варианты: слух, шорох, нашептывать, тихий голос
 
-- She began to whisper in his ear. — Она начала шептать ему на ухо.
-- Leaves whisper in the autumn wind. — Листья шелестят на осеннем ветру.
-- I heard a whisper behind me. — Я услышал шорох позади себя.
+- She spoke in a low whisper so no one could hear. — Она говорила тихим шепотом, чтобы никто не услышал.
+- Don't whisper about me behind my back. — Не шепчитесь обо мне за моей спиной.
+- The wind made the leaves whisper in the trees. — Ветер заставлял листья на деревьях шелестеть.
 
-## ✅ thorough → тщательный
+## ✅ thorough → тщательный, основательный
 
-EN → RU · /ˈθʌrə/ · прилагательное · 1.09 с
+gemini-3-flash-preview · EN → RU · /ˈθʌrə/ · прилагательное · 1.27 с
 
-Варианты: подробный, исчерпывающий, аккуратный, педантичный
+Варианты: детальный, полный, глубокий, всесторонний
 
-- She did a thorough job cleaning the house. — Она проделала тщательную работу по уборке дома.
-- The police are conducting a thorough investigation. — Полиция проводит тщательное расследование.
-- We need a thorough review of our plans. — Нам нужен подробный пересмотр наших планов.
+- The police conducted a thorough search of the building. — Полиция провела тщательный обыск здания.
+- She is very thorough in her work. — Она очень основательна в своей работе.
+- We need a thorough understanding of the situation. — Нам нужно полное понимание ситуации.
 
 ## ✅ awkward → неловкий
 
-EN → RU · /ˈɔːkwəd/ · прилагательное · 1.70 с
+gemini-3-flash-preview · EN → RU · /ˈɔːkwəd/ · прилагательное · 3.35 с
 
-Варианты: неуклюжий, затруднительный, неудобный, странный
+Варианты: неуклюжий, затруднительный, неудобный, нескладный
 
-- There was an awkward silence in the room. — В комнате повисло неловкое молчание.
-- He made an awkward movement and dropped his cup. — Он сделал неловкое движение и уронил чашку.
-- She asked me an awkward question. — Она задала мне неудобный вопрос.
+- There was an awkward silence after his comment. — После его комментария воцарилось неловкое молчание.
+- He is still at that awkward age. — Он все еще в том самом трудном возрасте.
+- The box was very heavy and awkward to carry. — Коробка была очень тяжелой и неудобной для переноски.
 
 ## ✅ tired → уставший
 
-EN → RU · /ˈtaɪəd/ · прилагательное · 1.17 с
+gemini-3-flash-preview · EN → RU · /ˈtaɪəd/ · прилагательное · 2.76 с
 
-Варианты: утомленный, изнуренный, надоевший, утомительный
+Варианты: утомленный, изнуренный, надоевший, банальный
 
-- She was too tired to argue. — Она была слишком усталой, чтобы спорить.
-- I am tired of doing the same thing every day. — Мне надоело делать одно и то же каждый день.
-- He had a tired look on his face. — У него на лице было уставшее выражение.
+- I am so tired after a long day at work. — Я так устал после долгого рабочего дня.
+- She is tired of hearing the same excuses. — Ей надоело слушать одни и те же оправдания.
+- The runner looked extremely tired after the marathon. — Бегун выглядел крайне изнуренным после марафона.
 
 ## ✅ honest → честный
 
-EN → RU · /ˈɒnɪst/ · прилагательное · 1.19 с
+gemini-3.1-flash-lite · EN → RU · /ˈɒnɪst/ · прилагательное · 2.99 с
 
-Варианты: откровенный, искренний, прямой, порядочный
+Варианты: искренний, правдивый, порядочный
 
-- To be honest, I didn't like the movie. — Честно говоря, мне не понравился фильм.
-- He is an honest man who always tells the truth. — Он честный человек, который всегда говорит правду.
-- She made an honest mistake. — Она совершила честную ошибку.
+- He is an honest man. — Он честный человек.
+- To be honest, I don't know. — Честно говоря, я не знаю.
+- She gave an honest answer. — Она дала искренний ответ.
 
-## ✅ meanwhile → между тем
+## ✅ meanwhile → тем временем
 
-EN → RU · /ˈmiːn.waɪl/ · наречие · 1.30 с
+gemma-4-26b-a4b-it · EN → RU · /ˈmiːn.waɪl/ · наречие · 30.84 с
 
-Варианты: тем временем, в то же время, междупрочим, впрочем
+Варианты: между тем, тем временем как, одновременно
 
-- Meanwhile, the weather began to change. — Между тем погода начала меняться.
-- I will cook dinner; meanwhile, you can set the table. — Я приготовлю ужин, а тем временем ты можешь накрыть на стол.
-- She was busy working, and I, meanwhile, read a book. — Она была занята работой, а я в то же время читал книгу.
+- I'll cook dinner; meanwhile, you clean the room. — Я приготовлю ужин; тем временем, ты убери в комнате.
+- The film starts in an hour; meanwhile, let's grab a coffee. — Фильм начинается через час; тем временем, давай выпьем кофе.
+- The situation is improving, but meanwhile, we must remain cautious. — Ситуация улучшается, но тем временем, мы должны оставаться осторожными.
 
 ## ✅ suggest → предлагать
 
-EN → RU · /səˈdʒest/ · глагол · 1.34 с
+gemini-3.1-flash-lite · EN → RU · /səˈdʒest/ · глагол · 1.09 с
 
-Варианты: советовать, намекать, выдвигать предложение, подразумевать
+Варианты: советовать, наводить на мысль, выдвигать предложение
 
-- Can you suggest a good restaurant here? — Можешь предложить хороший ресторан здесь?
-- I suggest that we start the meeting early. — Я предлагаю начать встречу пораньше.
-- His behavior suggests that he is hiding something. — Его поведение намекает на то, что он что-то скрывает.
+- I suggest we go home now. — Я предлагаю пойти домой сейчас.
+- Can you suggest a good book? — Можешь посоветовать хорошую книгу?
+- His smile suggests he is happy. — Его улыбка говорит о том, что он счастлив.
 
-## ✅ appointment → встреча
+## ✅ appointment → назначенная встреча
 
-EN → RU · /əˈpɔɪntmənt/ · существительное · 1.50 с
+gemini-3-flash-preview · EN → RU · /əˈpɔɪntmənt/ · существительное · 17.92 с
 
-Варианты: прием, назачение, свидание, должность
+Варианты: запись, прием, назначение, должность
 
-- I have an appointment with the doctor at three. — У меня назначена встреча с врачом на три часа.
-- She made an appointment for a haircut. — Она записалась на стрижку.
-- His appointment as director was announced yesterday. — О его назначении директором было объявлено вчера.
+- I have a doctor's appointment at ten o'clock. — У меня запись к врачу на десять часов.
+- She accepted the appointment as the new director. — Она приняла назначение на должность нового директора.
+- Please call to cancel your appointment if you can't make it. — Пожалуйста, позвоните, чтобы отменить встречу, если вы не сможете прийти.
 
-## ✅ sustainable → экологичный
+## ✅ sustainable → устойчивый
 
-EN → RU · /səˈsteɪnəbl/ · прилагательное · 1.23 с
+gemini-3-flash-preview · EN → RU · /səˈsteɪnəbl/ · прилагательное · 15.09 с
 
-Варианты: устойчивый, возобновляемый, безвредный для окружающей среды, жизнеспособный
+Варианты: экологически рациональный, жизнеспособный, длительный, самоподдерживающийся
 
-- We need to find more sustainable sources of energy. — Нам нужно найти более возобновляемые источники энергии.
-- The company is committed to sustainable agriculture practices. — Компания привержена методам устойчивого сельского хозяйства.
-- Is this packaging made from sustainable materials? — Эта упаковка сделана из экологичных материалов?
+- We need to find a sustainable way to use our natural resources. — Нам нужно найти устойчивый способ использования наших природных ресурсов.
+- The company is committed to sustainable development and green energy. — Компания привержена устойчивому развитию и экологически чистой энергии.
+- This level of spending is not sustainable in the long run. — Такой уровень расходов не является жизнеспособным в долгосрочной перспективе.
 
 ## ✅ environment → окружающая среда
 
-EN → RU · /ɪnˈvaɪrənmənt/ · существительное · 1.17 с
+gemma-4-26b-a4b-it · EN → RU · /ɪnˈvaɪərənmənt/ · существительное · 3.77 с
 
-Варианты: среда, обстановка, условия, экология
+Варианты: окружение, обстановка-, среда, stundia
 
-- We must protect the environment from pollution. — Мы должны защищать окружающую среду от загрязнения.
-- Children need a safe learning environment. — Детям нужна безопасная учебная среда.
-- Changes in the economic environment affected our business. — Изменения в экономической обстановке повлияли на наш бизнес.
+- We must protect the natural environment. — Мы должны защищать окружающую природную среду.
+- study in a quiet environment is better. — Учиться в тихой обстановке наиболее эффективно.
+- the company works in a friendly environment. — Компания работает в дружелюбной атмосфере.
 
 ## ✅ behaviour → поведение
 
-EN → RU · /bɪˈheɪvjə/ · существительное · 1.17 с
+gemini-3.1-flash-lite · EN → RU · /bɪˈheɪvjə/ · существительное · 49.37 с
 
-Варианты: манеры, образ действий, поступки
+Варианты: манеры, поступок, режим работы
 
-- His behaviour was unacceptable at the party. — Его поведение на вечеринке было неприемлемым.
-- We need to study the behaviour of animals in the wild. — Нам нужно изучать поведение животных в дикой природе.
-- Good behaviour should be rewarded. — Хорошее поведение должно быть вознаграждено.
+- His behaviour was unacceptable. — Его поведение было неприемлемым.
+- She has good manners and behaviour. — У неё хорошие манеры и поведение.
+- The animal's behaviour is unpredictable. — Поведение этого животного непредсказуемо.
 
 ## ✅ lazy → ленивый
 
-EN → RU · /ˈleɪzi/ · прилагательное · 1.10 с
+gemini-3.1-flash-lite · EN → RU · /ˈleɪzi/ · прилагательное · 3.58 с
 
-Варианты: праздный, нехотящий, вялый, нерадивый
+Варианты: пассивный, нерадивый, бездеятельный
 
-- He is too lazy to do his homework. — Он слишком ленив, чтобы делать домашнее задание.
-- It was a lazy Sunday afternoon. — Это был ленивый воскресный день.
-- Don't be lazy, help me clean the kitchen. — Не ленись, помоги мне убрать кухню.
+- He is too lazy to do his homework. — Он слишком ленив, чтобы делать домашнюю работу.
+- It was a lazy Sunday afternoon. — Это был ленивый воскресный полдень.
+- Don't be so lazy and help me. — Не будь таким ленивым и помоги мне.
 
-## ✅ eager → страстно желающий
+## ✅ eager → полный энтузиазма
 
-EN → RU · /ˈiːɡə(r)/ · прилагательное · 1.30 с
+gemini-3.1-flash-lite · EN → RU · /ˈiːɡə/ · прилагательное · 1.47 с
 
-Варианты: нетерпеливый, алчущий, усердный, заинтересованный
+Варианты: страстно желающий, нетерпеливый, рвущийся, усердный
 
-- She was eager to learn about new cultures. — Она страстно желала узнать о новых культурах.
-- The eager students raised their hands. — Усердные студенты подняли руки.
-- He is eager for success. — Он жаждет успеха.
+- He is eager to start his new job. — Он горит желанием приступить к новой работе.
+- They were eager for news from home. — Они с нетерпением ждали новостей из дома.
+- She is an eager student. — Она очень усердная студентка.
 
 ## ✅ fear → страх
 
-EN → RU · /fɪə(r)/ · существительное · 1.10 с
+gemini-3.1-flash-lite · EN → RU · /fɪər/ · существительное · 1.16 с
 
-Варианты: боязнь, опасение, страшиться, пугаться
+Варианты: боязнь, опасение, пугаться, опасаться
 
-- She felt a sudden wave of fear. — Она почувствовала внезапную волну страха.
-- He had a great fear of heights. — У него была сильная боязнь высоты.
-- They overcame their fear and spoke out. — Они преодолели свой страх и высказались.
+- He has a fear of heights. — У него боязнь высоты.
+- She overcame her fear of public speaking. — Она преодолела свой страх перед публичными выступлениями.
+- I fear that it might rain today. — Боюсь, что сегодня может пойти дождь.
 
 ## ✅ mirror → зеркало
 
-EN → RU · /ˈmɪrə/ · существительное · 3.65 с
+gemini-3.1-flash-lite · EN → RU · /ˈmɪrə/ · существительное · 29.44 с
 
-Варианты: отражать, отражение, зеркальный, подобие
+Варианты: отражать, отражение, подражать
 
 - She looked at herself in the mirror. — Она посмотрела на себя в зеркало.
-- His latest book is a mirror of society. — Его последняя книга является зеркалом общества.
-- The calm water began to mirror the mountains. — Спокойная вода начала отражать горы.
+- The lake was a perfect mirror of the sky. — Озеро было идеальным отражением неба.
+- His actions mirror his true intentions. — Его действия отражают его истинные намерения.
 
 ## ✅ neighbour → сосед
 
-EN → RU · /ˈneɪbə/ · существительное · 1.31 с
+gemini-3.1-flash-lite · EN → RU · /ˈneɪbə/ · существительное · 29.79 с
 
-Варианты: соседка, ближний, соседский, находиться по соседству
+Варианты: соседка, ближний
 
-- My neighbour helped me fix my car. — Мой сосед помог мне починить машину.
-- We live in the same house with our neighbour. — Мы живем в одном доме с нашей соседкой.
-- Love your neighbour as yourself. — Возлюби ближнего твоего, как самого себя.
+- My neighbour is very friendly. — Мой сосед очень дружелюбный.
+- I borrowed some sugar from my neighbour. — Я одолжил немного сахара у соседа.
+- Love your neighbour as yourself. — Возлюби ближнего своего, как самого себя.
 
 ## ✅ throw → бросать
 
-EN → RU · /θrəʊ/ · глагол · 1.71 с
+gemini-3.1-flash-lite · EN → RU · /θrəʊ/ · глагол · 5.43 с
 
-Варианты: кидать, метать, бросок, вечеринка
+Варианты: кидать, швырять, метать
 
-- Can you throw the ball to me? — Можешь бросить мне мяч?
-- She decided to throw a birthday party. — Она решила устроить вечеринку по случаю дня рождения.
-- Don't throw your old clothes away. — Не выбрасывай свою старую одежду.
+- Don't throw stones at the window. — Не бросай камни в окно.
+- She threw the ball to her brother. — Она бросила мяч своему брату.
+- He threw a party for his birthday. — Он устроил вечеринку в честь своего дня рождения.
+- ⚠︎ в примере не найдено слово: She threw the ball to her brother.
+- ⚠︎ в примере не найдено слово: He threw a party for his birthday.
 
 ## ✅ develop → развивать
 
-EN → RU · /dɪˈvɛp/ · глагол · 1.31 с
+gemini-3.1-flash-lite · EN → RU · /dɪˈveləp/ · глагол · 1.31 с
 
-Варианты: разрабатывать, совершенствовать, проявляться, вырабатывать
+Варианты: разрабатывать, создавать, проявляться
 
-- Children develop at different rates. — Дети развиваются с разной скоростью.
-- We need to develop a new strategy. — Нам нужно разработать новую стратегию.
-- She began to develop a fever. — У нее начала подниматься температура.
+- We need to develop new strategies. — Нам нужно разработать новые стратегии.
+- Exercise helps to develop muscles. — Упражнения помогают развивать мышцы.
+- The situation began to develop quickly. — Ситуация начала быстро развиваться.
 
 ## ✅ database → база данных
 
-EN → RU · /ˈdeɪtəbeɪs/ · существительное · 1.12 с
+gemini-3.1-flash-lite · EN → RU · /ˈdeɪtəbeɪs/ · существительное · 2.86 с
 
-Варианты: детальная база, хранилище данных
+Варианты: информационная база, банк данных
 
-- The company stores all customer information in a secure database. — Компания хранит всю информацию о клиентах в защищенной базе данных.
-- You can query the database to find specific records. — Вы можете сделать запрос к базе данных, чтобы найти конкретные записи.
-- Our team is working on migrating the database to a new server. — Наша команда работает над переносом базы данных на новый сервер.
+- The company stores all records in a secure database. — Компания хранит все записи в защищенной базе данных.
+- You need to update the database regularly. — Вам нужно регулярно обновлять базу данных.
+- He is an expert in database management. — Он эксперт по управлению базами данных.
 
-## ✅ request → запрос
+## ✅ request → просьба
 
-EN → RU · /rɪˈkwɛst/ · существительное · 1.32 с
+gemini-3.1-flash-lite · EN → RU · /rɪˈkwest/ · существительное · 1.29 с
 
-Варианты: просьба, ходатайство, заявка, требование
+Варианты: запрос, требование, заявка, просить
 
-- She made a special request for a vegetarian meal. — Она сделала специальный запрос на вегетарианское блюдо.
-- The manager denied our request for extra time. — Менеджер отклонил нашу просьбу о дополнительном времени.
-- All requests must be submitted in writing. — Все запросы должны подаваться в письменной форме.
+- He made a request for more information. — Он подал запрос на получение дополнительной информации.
+- The request was denied by the manager. — Просьба была отклонена менеджером.
+- I am writing in response to your request. — Я пишу в ответ на ваш запрос.
 
-## ❌ deploy → разворачивать
+## ✅ deploy → развертывать
 
-EN → RU · /dɪˈplɔɪ/ · глагол · 1.03 с
+gemini-3.1-flash-lite · EN → RU · /dɪˈplɔɪ/ · глагол · 1.06 с
 
-Варианты: применять, размещать, внедрять, задействовать
+Варианты: применять, размещать, вводить в действие
 
-- The company decided to deploy a new software version. — Компания решила развернуть новую версию программного обеспечения.
-- Troops were deployed to the border. — Войска были размещены на границе.
-- We need to deploy all available resources. — Нам нужно задействовать все доступные ресурсы.
-- ✗ нет ожидаемого значения (развер/развёрт/деплой)
+- The army was deployed to the border. — Армия была развернута на границе.
+- We need to deploy new software updates. — Нам нужно развернуть новые обновления программного обеспечения.
+- The company deployed all its resources. — Компания задействовала все свои ресурсы.
 
 ## ✅ bug → жук
 
-EN → RU · /bʌɡ/ · существительное · 1.07 с
+gemini-3.1-flash-lite · EN → RU · /bʌɡ/ · существительное · 0.97 с
 
-Варианты: ошибка, клоп, микрофон, помешанный
+Варианты: ошибка, баг, клоп, подслушивающее устройство
 
-- There is a bug crawling on the wall. — По стене ползет жук.
-- The software engineer found a bug in the code. — Инженер-программист нашел ошибку в коде.
-- She has been bitten by the travel bug. — Она заразилась страстью к путешествиям.
+- I found a small bug on the leaf. — Я нашел маленького жука на листе.
+- The software has a serious bug. — В этой программе есть серьезная ошибка.
+- They planted a bug in his office. — Они установили жучок в его кабинете.
 
 ## ✅ give up → сдаваться
 
-EN → RU · /ɡɪv ʌp/ · фразовый глагол · 1.25 с
+gemini-3.1-flash-lite · EN → RU · /ɡɪv ʌp/ · фразовый глагол · 1.14 с
 
-Варианты: бросить, отказываться, уступать, покидать
+Варианты: бросать, отказываться, прекращать, оставлять попытки
 
-- Never give up on your dreams. — Никогда не отказывайтесь от своих мечт.
-- I tried to solve the puzzle and finally gave up. — Я пытался решить головоломку и в конце концов сдался.
-- He decided to give up smoking for health reasons. — Он решил бросить курить по состоянию здоровья.
-- ⚠︎ в примере не найдено слово: I tried to solve the puzzle and finally gave up.
+- Never give up on your dreams. — Никогда не отказывайся от своих мечтаний.
+- I decided to give up smoking. — Я решил бросить курить.
+- Don't give up so easily. — Не сдавайся так легко.
 
 ## ✅ look forward to → ждать с нетерпением
 
-EN → RU · /lʊk ˈfɔːwəd tuː/ · фразовый глагол · 1.01 с
+gemini-3.1-flash-lite · EN → RU · /lʊk ˈfɔːwəd tuː/ · фразовый глагол · 1.08 с
 
-Варианты: предвкушать, ожидать с нетерпением
+Варианты: предвкушать, ожидать, надеяться на
 
-- I look forward to hearing from you. — Я жду вашего ответа с нетерпением.
-- We look forward to our vacation. — Мы предвкушаем наш отпуск.
-- She looks forward to meeting the new team. — Она ждет не дождется встречи с новой командой.
+- I look forward to hearing from you. — С нетерпением жду вашего ответа.
+- We look forward to the weekend. — Мы с нетерпением ждем выходных.
+- She looks forward to meeting him. — Она с нетерпением ждет встречи с ним.
 
 ## ✅ take off → взлетать
 
-EN → RU · /teɪk ɒf/ · фразовый глагол · 1.06 с
+gemini-3.1-flash-lite · EN → RU · /teɪk ɒf/ · фразовый глагол · 4.95 с
 
-Варианты: снимать, уходить, добиваться успеха, брать отгул
+Варианты: снимать одежду, уходить, добиваться успеха
 
 - The plane will take off in ten minutes. — Самолет взлетит через десять минут.
-- Please take off your shoes before entering. — Пожалуйста, снимите обувь перед входом.
-- Her business started to take off last year. — Её бизнес начал стремительно развиваться в прошлом году.
+- Please take off your coat. — Пожалуйста, снимите пальто.
+- His career really started to take off. — Его карьера действительно пошла в гору.
 
 ## ✅ get along → ладить
 
-EN → RU · /ɡɛt əˈlɒŋ/ · фразовый глагол · 1.30 с
+gemini-3.1-flash-lite · EN → RU · /ɡet əˈlɒŋ/ · фразовый глагол · 1.37 с
 
-Варианты: уживаться, продвигаться, поживать, справляться
+Варианты: уживаться, справляться, преуспевать
 
-- Do you get along with your neighbours? — Ты ладишь со своими соседями?
-- How are you getting along on the new project? — Как у тебя продвигается работа над новым проектом?
-- It is time for us to get along. — Нам пора идти.
+- We get along very well. — Мы очень хорошо ладим.
+- Do you get along with your sister? — Ты ладишь со своей сестрой?
+- How are you getting along with your work? — Как у тебя продвигается работа?
 
-## ✅ break down → ломаться
+## ❌ break down → ломаться
 
-EN → RU · /ˈbreɪk daʊn/ · фразовый глагол · 1.34 с
+gemini-3.1-flash-lite · EN → RU · /breɪk daʊn/ · фразовый глагол · 1.07 с
 
-Варианты: разрушать, классифицировать, терять самообладание, срываться
+Варианты: разбирать, классифицировать, потерять самообладание
 
 - My car broke down on the way to work. — Моя машина сломалась по дороге на работу.
-- Negotiations broke down after five hours. — Переговоры сорвались через пять часов.
-- Let's break the project down into smaller tasks. — Давайте разделим проект на более мелкие задачи.
+- We need to break down the project into smaller tasks. — Нам нужно разбить проект на более мелкие задачи.
+- She broke down when she heard the bad news. — Она разрыдалась, когда услышала плохие новости.
+- ✗ нет ожидаемого значения (слома/слом/разруш/разбит/поломк/расстро)
 - ⚠︎ в примере не найдено слово: My car broke down on the way to work.
-- ⚠︎ в примере не найдено слово: Negotiations broke down after five hours.
+- ⚠︎ в примере не найдено слово: She broke down when she heard the bad news.
 
-## ✅ figure out → выяснить
+## ✅ figure out → понимать
 
-EN → RU · /ˈfɪɡər aʊt/ · фразовый глагол · 1.02 с
+gemini-3.1-flash-lite · EN → RU · /ˈfɪɡər aʊt/ · фразовый глагол · 1.59 с
 
-Варианты: понять, разобраться, сообразить, вычислить
+Варианты: выяснять, разбираться, находить решение, догадываться
 
-- I need to figure out how this works. — Мне нужно разобраться, как это работает.
-- Can you figure out the answer to this puzzle? — Ты можешь найти ответ на эту загадку?
-- She couldn't figure out why he was so angry. — Она не могла понять, почему он так злился.
+- I need to figure out how to fix this. — Мне нужно понять, как это исправить.
+- Have you figured out the answer yet? — Ты уже выяснил ответ?
+- It took me a while to figure him out. — Мне потребовалось время, чтобы разобраться в нём.
 
-## ✅ by the way → между прочим
+## ✅ by the way → кстати
 
-EN → RU · /baɪ ðə ˈweɪ/ · вводная фраза · 1.15 с
+gemini-3.1-flash-lite · EN → RU · /baɪ ðə weɪ/ · вводное выражение · 0.90 с
 
-Варианты: к слову, кстати, кстати сказать
+Варианты: между прочим, к слову, кстати говоря
 
-- By the way, did you see that movie? — Между прочим, ты видел тот фильм?
-- I need to buy milk, and by the way, we are out of bread. — Мне нужно купить молоко, и кстати, у нас закончился хлеб.
-- By the way, thank you for your help yesterday. — К слову, спасибо тебе за вчерашнюю помощь.
+- By the way, did you see him? — Кстати, ты его видел?
+- I forgot to mention, by the way, that I'm leaving. — Я, кстати, забыл упомянуть, что уезжаю.
+- By the way, what time is it? — Кстати, сколько сейчас времени?
 
-## ✅ piece of cake → пара пустяков
+## ✅ piece of cake → проще простого
 
-EN → RU · /piːs əv keɪk/ · идиома · 1.39 с
+gemini-3.1-flash-lite · EN → RU · /piːs əv keɪk/ · идиома · 3.78 с
 
-Варианты: проще простого, бабкое дело, плюнуть, легче легкого
+Варианты: пара пустяков, раз плюнуть, легче легкого, бабье дело
 
-- Don't worry about the exam, it will be a piece of cake. — Не беспокойся об экзамене, это будет проще простого.
-- For him, fixing computers is a piece of cake. — Для него починить компьютеры — пара пустяков.
-- The test turned out to be a piece of cake. — Тест оказался проще простого.
+- The exam was a piece of cake. — Экзамен был проще простого.
+- Fixing the computer is a piece of cake for him. — Починить компьютер для него — пара пустяков.
+- Don't worry, the job will be a piece of cake. — Не волнуйся, эта работа будет легче легкого.
 
 ## ✅ nevertheless → тем не менее
 
-EN → RU · /ˌnevəðəˈles/ · наречие · 1.66 с
+gemini-3.1-flash-lite · EN → RU · /ˌnevəðəˈles/ · наречие · 1.91 с
 
-Варианты: впрочем, однако, несмотря на это, все же
+Варианты: однако, всё же, несмотря на это, впрочем
 
-- The weather was cold; nevertheless, we went for a walk. — Погода была холодной, тем не менее мы пошли на прогулку.
-- She was tired, but she finished the report nevertheless. — Она устала, но всё же закончила отчёт.
-- It is difficult, nevertheless it is worth trying. — Это сложно, однако стоит попробовать.
+- It was raining; nevertheless, we went out. — Шёл дождь, тем не менее мы вышли.
+- The plan is risky; nevertheless, it might work. — План рискованный, однако он может сработать.
+- He was tired; nevertheless, he finished the work. — Он был уставшим, но всё же закончил работу.
 
 ## ✅ squirrel → белка
 
-EN → RU · /ˈskwɪrəl/ · существительное · 1.32 с
+gemini-3.1-flash-lite · EN → RU · /ˈskwɪrəl/ · существительное · 1.81 с
 
-Варианты: векша
+Варианты: беличий, запасать
 
-- A squirrel climbed up the oak tree. — Белка взбиралась на дуб.
-- The squirrel hid its nuts in the ground. — Белка спрятала свои орехи в земле.
-- We watched a cute squirrel eating a seed. — Мы наблюдали, как милая белка ест семечко.
+- A squirrel ran up the tree. — Белка взбежала на дерево.
+- The squirrel is hiding nuts for winter. — Белка прячет орехи на зиму.
+- I saw a squirrel in the park today. — Сегодня я видел белку в парке.
 
 ## ✅ кот → cat
 
-RU → EN · /kæt/ · существительное · 1.05 с
+gemini-3.1-flash-lite · RU → EN · /kæt/ · существительное · 1.18 с
 
-Варианты: tom, tomcat, pussycat, mouser
+Варианты: tomcat, puss, kitty
 
 - The cat is sleeping on the sofa. — Кот спит на диване.
-- She fed her cat before leaving. — Она покормила своего кота перед уходом.
-- A black cat crossed the road. — Черный кот перебежал дорогу.
+- My cat loves to chase laser pointers. — Мой кот любит гоняться за лазерной указкой.
+- She fed the stray cat outside. — Она покормила бездомного кота на улице.
 
 ## ✅ собака → dog
 
-RU → EN · /dɒɡ/ · существительное · 1.47 с
+gemini-3.1-flash-lite · RU → EN · /dɒɡ/ · существительное · 0.98 с
 
-Варианты: hound, canine, mut
+Варианты: hound, pooch, canine, mut
 
-- The dog barked at the mailman. — Собака залаяла на почтальона.
-- She takes her dog for a walk every morning. — Она выгуливает свою собаку каждое утро.
-- He is a friendly dog who loves children. — Он дружелюбная собака, которая любит детей.
+- The dog is barking loudly. — Собака громко лает.
+- He took his dog for a walk. — Он пошел гулять со своей собакой.
+- Every dog has its day. — Будет и на нашей улице праздник.
 
 ## ✅ дом → house
 
-RU → EN · /haʊs/ · существительное · 1.29 с
+gemini-3.1-flash-lite · RU → EN · /haʊs/ · существительное · 1.22 с
 
-Варианты: home, building, residence, dwelling
+Варианты: home, building, residence
 
-- They live in a large brick house. — Они живут в большом кирпичном доме.
-- We bought a new house last year. — Мы купили новый дом в прошлом году.
-- The house is painted white. — Дом покрашен в белый цвет.
+- They live in a big house. — Они живут в большом доме.
+- I am going home now. — Я сейчас иду домой.
+- He built a house for his family. — Он построил дом для своей семьи.
 
 ## ✅ яблоко → apple
 
-RU → EN · /ˈæpl/ · существительное · 0.92 с
+gemini-3.1-flash-lite · RU → EN · /ˈæp.əl/ · существительное · 0.91 с
 
-- She ate a red apple for lunch. — Она съела красное яблоко на обед.
-- An apple a day keeps the doctor away. — По яблоку в день — и врач не нужен.
-- He cut the apple into four pieces. — Он разрезал яблоко на четыре части.
+- She ate a red apple. — Она съела красное яблоко.
+- An apple a day keeps the doctor away. — Кто яблоко в день съедает, у того врач не бывает.
+- He peeled the apple with a knife. — Он почистил яблоко ножом.
 
 ## ✅ красивый → beautiful
 
-RU → EN · /ˈbjuːtɪfl/ · прилагательное · 1.15 с
+gemini-3.1-flash-lite · RU → EN · /ˈbjuːtɪfl/ · прилагательное · 0.87 с
 
-Варианты: pretty, handsome, lovely, attractive
+Варианты: pretty, handsome, lovely, good-looking
 
-- She wore a beautiful dress to the party. — Она была одета в красивое платье на вечеринке.
-- We watched a beautiful sunset over the ocean. — Мы наблюдали красивый закат над океаном.
-- He has a beautiful singing voice. — У него красивый певческий голос.
+- She is a beautiful woman. — Она красивая женщина.
+- We had a beautiful day at the beach. — Мы чудесно провели день на пляже.
+- What a beautiful view! — Какой прекрасный вид!
 
 ## ✅ благодарный → grateful
 
-RU → EN · /ˈɡreɪtfl/ · прилагательное · 1.07 с
+gemini-3.1-flash-lite · RU → EN · /ˈɡreɪtfl/ · прилагательное · 1.09 с
 
 Варианты: thankful, appreciative, obliged
 
-- I am so grateful for your help. — Я так благодарен за вашу помощь.
-- She was grateful to receive the award. — Она была признательна за получение награды.
-- We are truly grateful for all your support. — Мы искренне благодарны за всю вашу поддержку.
+- I am very grateful for your help. — Я очень благодарен вам за помощь.
+- She sent a grateful letter to her teacher. — Она отправила благодарное письмо своему учителю.
+- We are grateful that you could come. — Мы благодарны, что вы смогли прийти.
 
 ## ✅ однако → however
 
-RU → EN · /haʊˈevə/ · наречие · 1.56 с
+gemini-3.1-flash-lite · RU → EN · /haʊˈevə/ · союз · 4.67 с
 
-Варианты: nevertheless, yet, though, nonetheless
+Варианты: but, nevertheless, yet, though
 
-- The weather was cold; however, we enjoyed the walk. — Погода была холодной, однако нам понравилась прогулка.
-- She wanted to go; however, she had no time. — Она хотела пойти, однако у нее не было времени.
-- This method is simple; however, it has some flaws. — Этот метод прост, однако у него есть некоторые недостатки.
+- It is raining; however, we will go out. — Идет дождь, однако мы пойдем гулять.
+- He is tired, but he keeps working. — Он устал, однако продолжает работать.
+- The plan is good; nevertheless, it is risky. — План хорош, однако он рискованный.
 
 ## ✅ надёжный → reliable
 
-RU → EN · /rɪˈlaɪəbl/ · прилагательное · 1.12 с
+gemini-3.1-flash-lite · RU → EN · /rɪˈlaɪəbl/ · прилагательное · 1.09 с
 
-Варианты: dependable, trustworthy, secure, solid
+Варианты: dependable, trustworthy, secure, sound
 
-- He is a reliable friend who is always there. — Он надежный друг, который всегда рядом.
-- We need a more reliable car for long trips. — Нам нужна более надежная машина для дальних поездок.
-- Is this source of information reliable? — Надежен ли этот источник информации?
+- He is a very reliable person. — Он очень надежный человек.
+- We need a reliable car for the trip. — Нам нужна надежная машина для поездки.
+- This is a reliable source of information. — Это надежный источник информации.
 
 ## ✅ улучшить → improve
 
-RU → EN · /ɪmˈpruːv/ · глагол · 1.53 с
+gemini-3.1-flash-lite · RU → EN · /ɪmˈpruːv/ · глагол · 2.22 с
 
 Варианты: enhance, better, upgrade, ameliorate
 
-- We need to improve our customer service. — Нам нужно улучшить наше обслуживание клиентов.
-- She wants to improve her English skills. — Она хочет улучшить свои знания английского языка.
-- Regular exercise will improve your health. — Регулярные упражнения улучшат ваше здоровье.
+- I want to improve my English. — Я хочу улучшить свой английский.
+- We need to improve our service. — Нам нужно улучшить наш сервис.
+- This change will improve the situation. — Это изменение улучшит ситуацию.
 
 ## ✅ достичь → achieve
 
-RU → EN · /əˈtʃiːv/ · глагол · 1.29 с
+gemini-3.1-flash-lite · RU → EN · /əˈtʃiːv/ · глагол · 0.89 с
 
-Варианты: reach, attain, accomplish, gain
+Варианты: reach, attain, accomplish
 
-- She worked hard to achieve her goals. — Она упорно трудилась, чтобы достичь своих целей.
-- We hope to achieve success in this project. — Мы надеемся достичь успеха в этом проекте.
-- It takes time to achieve good results. — Требуется время, чтобы достичь хороших результатов.
+- They hope to achieve their goals. — Они надеются достичь своих целей.
+- Hard work helps you achieve success. — Упорный труд помогает достичь успеха.
+- We reached the top of the mountain. — Мы достигли вершины горы.
 
 ## ✅ знание → knowledge
 
-RU → EN · /ˈnɒlɪdʒ/ · существительное · 1.65 с
+gemini-3.1-flash-lite · RU → EN · /ˈnɒlɪdʒ/ · существительное · 2.05 с
 
-Варианты: learning, awareness, acquaintance, scholarship
+Варианты: learning, awareness, understanding, expertise
 
 - Knowledge is power. — Знание — сила.
-- She has a good knowledge of history. — У нее хорошие знания по истории.
-- He shared his knowledge with the team. — Он поделился своими знаниями с командой.
+- She has a deep knowledge of history. — У неё глубокие знания истории.
+- He has no knowledge of this matter. — Он ничего не знает об этом деле.
 
 ## ✅ погода → weather
 
-RU → EN · /ˈweðə(r)/ · существительное · 1.17 с
+gemini-3.1-flash-lite · RU → EN · /ˈweðə/ · существительное · 2.17 с
 
-- The weather is very nice today. — Сегодня очень хорошая погода.
-- Bad weather delayed our flight. — Плохая погода задержала наш рейс.
-- What's the weather like outside? — Какая погода на улице?
+Варианты: climate, conditions, meteorological situation
 
-## ✅ срок → period
+- The weather is beautiful today. — Сегодня прекрасная погода.
+- We had bad weather during our trip. — Во время нашей поездки была плохая погода.
+- The weather forecast predicts rain. — Прогноз погоды обещает дождь.
 
-RU → EN · /ˈpɪəriəd/ · существительное · 1.00 с
+## ✅ срок → term
 
-Варианты: term, deadline, time limit, sentence
+gemini-3.1-flash-lite · RU → EN · /tɜːm/ · существительное · 1.50 с
 
-- We completed the project within a short period. — Мы завершили проект в короткий срок.
-- The deadline for submission is Friday. — Срок подачи заявок — пятница.
-- He was sentenced to a long prison term. — Он был приговорен к длительному тюремному сроку.
+Варианты: deadline, period, time limit, duration
+
+- The contract is for a fixed term. — Контракт заключен на определенный срок.
+- We must meet the deadline. — Мы должны уложиться в срок.
+- He was sentenced to a long term in prison. — Его приговорили к длительному тюремному сроку.
 
 ## ✅ путешествие → journey
 
-RU → EN · /ˈdʒɜːni/ · существительное · 1.22 с
+gemini-3.1-flash-lite · RU → EN · /ˈdʒɜːni/ · существительное · 1.59 с
 
-Варианты: travel, trip, voyage, tour
+Варианты: trip, travel, voyage, tour
 
-- Life is a long and unpredictable journey. — Жизнь — это долгое и непредсказуемое путешествие.
-- They went on a long journey across Asia. — Они отправились в долгий путь по Азии.
-- The train journey takes about three hours. — Поездка на поезде занимает около трех часов.
+- It was a long and difficult journey. — Это было долгое и трудное путешествие.
+- We enjoyed our journey across Europe. — Нам понравилось наше путешествие по Европе.
+- The journey takes about three hours. — Путешествие занимает около трех часов.
 
 ## ✅ вызов → challenge
 
-RU → EN · /ˈtʃælɪndʒ/ · существительное · 1.10 с
+gemini-3.1-flash-lite · RU → EN · /ˈtʃælɪndʒ/ · существительное · 1.15 с
 
-Варианты: call, summons, defiance, dispute
+Варианты: call, summons, defiance
 
-- Learning a new language is a big challenge. — Изучение нового языка — это большой вызов.
-- She accepted the challenge to run a marathon. — Она приняла вызов пробежать марафон.
-- The company faces a serious economic challenge. — Компания сталкивается с серьезной экономической проблемой.
+- This job is a real challenge. — Эта работа — настоящий вызов.
+- He accepted the challenge. — Он принял вызов.
+- The doctor received an emergency call. — Врач получил экстренный вызов.
 
-## ✅ одолжить → borrow
+## ✅ одолжить → lend
 
-RU → EN · /ˈbɒrəʊ/ · глагол · 1.11 с
+gemini-3.1-flash-lite · RU → EN · /lend/ · глагол · 1.84 с
 
-Варианты: lend, loan, advance
+Варианты: borrow, loan, advance
 
-- Can I borrow your umbrella, please? — Могу я одолжить твой зонт, пожалуйста?
-- He asked to borrow some money. — Он попросил одолжить немного денег.
-- You can borrow books from the local library. — Вы можете брать книги в долг в местной библиотеке.
+- Can you lend me five dollars? — Можешь одолжить мне пять долларов?
+- I had to borrow a pen from him. — Мне пришлось одолжить у него ручку.
+- She lent him her car for the weekend. — Она одолжила ему свою машину на выходные.
 
 ## ✅ достаточно → enough
 
-RU → EN · /ɪˈnʌf/ · наречие · 1.37 с
+gemini-3.1-flash-lite · RU → EN · /ɪˈnʌf/ · наречие · 1.30 с
 
-Варианты: sufficient, adequately, plenty, fairly
+Варианты: sufficient, quite, rather, adequately
 
-- We have enough time to finish the project. — У нас достаточно времени, чтобы закончить проект.
-- Is this soup warm enough for you? — Этот суп достаточно теплый для тебя?
-- She was clever enough not to say anything. — Она была достаточно умна, чтобы ничего не говорить.
+- I have enough money. — У меня достаточно денег.
+- It is quite cold today. — Сегодня достаточно холодно.
+- That is enough for now. — На сегодня этого достаточно.
 
 ## ✅ шёпот → whisper
 
-RU → EN · /ˈwɪspə/ · существительное · 1.17 с
+gemini-3.1-flash-lite · RU → EN · /ˈwɪspə/ · существительное · 5.45 с
 
-Варианты: murmur, undertone, susuration, whispering
+Варианты: murmur, rustle, sotto voce
 
-- She spoke in a quiet whisper. — Она говорила тихим шепотом.
-- I heard a whisper in the dark. — Я услышал шепот в темноте.
-- Rumours spread by a subtle whisper. — Слухи распространяются едва слышным шепотом.
+- She spoke in a soft whisper. — Она говорила тихим шёпотом.
+- I heard a whisper in the dark. — Я услышал шёпот в темноте.
+- The wind was a mere whisper. — Ветер был едва слышным шёпотом.
 
 ## ✅ тщательный → thorough
 
-RU → EN · /ˈθʌrə/ · прилагательное · 1.09 с
+gemini-3.1-flash-lite · RU → EN · /ˈθʌrə/ · прилагательное · 1.07 с
 
-Варианты: careful, meticulous, detailed, rigorous
+Варианты: careful, meticulous, detailed, exhaustive
 
 - The police conducted a thorough investigation. — Полиция провела тщательное расследование.
-- She did a thorough job cleaning the house. — Она проделала тщательную работу по уборке дома.
-- A thorough knowledge of grammar is essential. — Тщательное знание грамматики имеет важное значение.
+- She gave the room a thorough cleaning. — Она тщательно убрала комнату.
+- We need a thorough analysis of the data. — Нам нужен тщательный анализ этих данных.
 
 ## ✅ неловкий → awkward
 
-RU → EN · /ˈɔːkwəd/ · прилагательное · 1.19 с
+gemini-3.1-flash-lite · RU → EN · /ˈɔːkwəd/ · прилагательное · 1.41 с
 
-Варианты: clumsy, embarrassing, uncomfortable, ungainly
+Варианты: embarrassing, clumsy, uncomfortable, gauche
 
-- There was an awkward silence in the room. — В комнате повисла неловкая пауза.
-- He made an awkward attempt to apologize. — Он сделал неловкую попытку извиниться.
-- I felt awkward wearing a suit to the beach. — Я чувствовал себя неловко в костюме на пляже.
+- There was an awkward silence. — Наступила неловкая тишина.
+- He felt awkward in his new suit. — Он чувствовал себя неловко в новом костюме.
+- It was an awkward question to ask. — Это был неловкий вопрос.
 
 ## ✅ усталый → tired
 
-RU → EN · /ˈtaɪəd/ · прилагательное · 1.62 с
+gemini-3.1-flash-lite · RU → EN · /ˈtaɪəd/ · прилагательное · 2.84 с
 
-Варианты: fatigued, exhausted, weary, jaded
+Варианты: weary, exhausted, fatigued, drained
 
-- I feel very tired after work today. — Я чувствую себя очень усталым после работы сегодня.
-- She gave him a tired smile. — Она одарила его усталой улыбкой.
-- The long journey left the children tired. — Долгое путешествие утомило детей.
+- I am very tired after work. — Я очень устал после работы.
+- He looked tired and pale. — Он выглядел уставшим и бледным.
+- She was too tired to speak. — Она была слишком уставшей, чтобы говорить.
 
 ## ✅ честный → honest
 
-RU → EN · /ˈɒnɪst/ · прилагательное · 1.21 с
+gemini-3.1-flash-lite · RU → EN · /ˈɒnɪst/ · прилагательное · 1.16 с
 
-Варианты: fair, upright, truthful, sincere
+Варианты: fair, sincere, upright, truthful
 
-- He is an honest man who never lies. — Он честный человек, который никогда не лжет.
-- I appreciate your honest feedback. — Я ценю твой честный отзыв.
-- It was an honest mistake. — Это была честная ошибка.
+- He is an honest man. — Он честный человек.
+- To be honest, I don't know. — Честно говоря, я не знаю.
+- She gave an honest opinion. — Она высказала честное мнение.
 
-## ✅ предложить → suggest
+## ✅ предложить → to offer
 
-RU → EN · /səˈdʒest/ · глагол · 1.10 с
+gemini-3.1-flash-lite · RU → EN · /əˈfə/ · глагол · 1.75 с
 
-Варианты: propose, offer, put forward, tender
+Варианты: to suggest, to propose, to put forward, to tender
 
-- Can you suggest a good restaurant? — Можешь предложить хороший ресторан?
-- She suggested going to the cinema. — Она предложила пойти в кино.
-- He suggested a new plan for the project. — Он предложил новый план для проекта.
+- He offered me a cup of tea. — Он предложил мне чашку чая.
+- I suggest we leave early. — Я предлагаю уйти пораньше.
+- They proposed a new plan. — Они предложили новый план.
+- ⚠︎ в примере не найдено слово: He offered me a cup of tea.
+- ⚠︎ в примере не найдено слово: I suggest we leave early.
+- ⚠︎ в примере не найдено слово: They proposed a new plan.
 
 ## ✅ встреча → meeting
 
-RU → EN · /ˈmiːtɪŋ/ · существительное · 1.26 с
+gemini-3.1-flash-lite · RU → EN · /ˈmiːtɪŋ/ · существительное · 1.98 с
 
-Варианты: appointment, encounter, gathering, interview
+Варианты: encounter, appointment, gathering, date
 
-- I have an important meeting at ten. — У меня важная встреча в десять.
-- Let's arrange a meeting tomorrow. — Давайте организуем встречу завтра.
-- Our accidental encounter was a pleasant surprise. — Наша случайная встреча была приятным сюрпризом.
+- I have a meeting at ten. — У меня встреча в десять.
+- Our first meeting was unexpected. — Наша первая встреча была неожиданной.
+- Let's arrange a meeting. — Давайте договоримся о встрече.
 
 ## ✅ устойчивый → stable
 
-RU → EN · /ˈsteɪbl/ · прилагательное · 1.34 с
+gemini-3.1-flash-lite · RU → EN · /ˈsteɪbl/ · прилагательное · 2.15 с
 
-Варианты: steady, sustainable, resilient, firm
+Варианты: steady, sustainable, resistant, firm
 
-- The country needs a stable government. — Стране требуется стабильное правительство.
-- Make sure the ladder is stable before climbing. — Убедитесь, что лестница устойчива, прежде чем лезть.
-- She has a stable income now. — Теперь у нее устойчивый доход.
+- The patient is in a stable condition. — Состояние пациента стабильное.
+- We need a stable connection for the call. — Нам нужно устойчивое соединение для звонка.
+- He has a stable job with a good salary. — У него устойчивая работа с хорошей зарплатой.
 
 ## ✅ окружающая среда → environment
 
-RU → EN · /ɪnˈvaɪrənmənt/ · существительное · 1.30 с
+gemini-3.1-flash-lite · RU → EN · /ɪnˈvaɪərənmənt/ · существительное · 1.94 с
 
-Варианты: surroundings, ambient, milieu
+Варианты: surroundings, habitat, setting, milieu
 
-- We must protect the environment from pollution. — Мы должны защищать окружающую среду от загрязнения.
-- A clean environment is essential for our health. — Чистая окружающая среда важна для нашего здоровья.
-- The new factory could harm the local environment. — Новый завод может нанести вред местной окружающей среде.
+- We must protect the environment. — Мы должны защищать окружающую среду.
+- The company cares about the environment. — Компания заботится об окружающей среде.
+- He works in a stressful environment. — Он работает в стрессовой обстановке.
 
 ## ✅ поведение → behavior
 
-RU → EN · /bɪˈheɪvjə/ · существительное · 1.66 с
+gemini-3.1-flash-lite · RU → EN · /bɪˈheɪvjə/ · существительное · 1.01 с
 
 Варианты: conduct, demeanor, manner, attitude
 
-- His behavior at the party was unacceptable. — Его поведение на вечеринке было неприемлемым.
-- Teachers noticed a sudden change in her behavior. — Учителя заметили внезапное изменение в её поведении.
-- Good behavior is rewarded in this school. — Хорошее поведение поощряется в этой школе.
+- His behavior was unacceptable. — Его поведение было неприемлемым.
+- She is known for her good behavior. — Она известна своим хорошим поведением.
+- The child's behavior improved significantly. — Поведение ребенка значительно улучшилось.
 
 ## ✅ ленивый → lazy
 
-RU → EN · /ˈleɪzi/ · прилагательное · 1.18 с
+gemini-3.1-flash-lite · RU → EN · /ˈleɪzi/ · прилагательное · 1.17 с
 
-Варианты: idle, slothful, inactive, indolent
+Варианты: indolent, slothful, idle, sluggish
 
-- He is too lazy to do his homework. — Он слишком ленив, чтобы делать домашнее задание.
-- It was a lazy Sunday afternoon. — Это был ленивый воскресный день.
-- Stop being lazy and help me. — Хватит лениться и помоги мне.
+- He is too lazy to clean his room. — Он слишком ленив, чтобы убраться в своей комнате.
+- It was a lazy Sunday afternoon. — Это был ленивый воскресный полдень.
+- Don't be so lazy and help me. — Не будь таким ленивым и помоги мне.
 
 ## ✅ страх → fear
 
-RU → EN · /fɪə/ · существительное · 1.05 с
+gemini-3.1-flash-lite · RU → EN · /fɪər/ · существительное · 1.04 с
 
-Варианты: dread, terror, fright, scare
+Варианты: dread, fright, terror, anxiety
 
-- She felt a sudden fear of the dark. — Она почувствовала внезапный страх перед темнотой.
-- He overcame his fear of heights. — Он преодолел свой страх высоты.
-- Fear can sometimes prevent us from acting. — Страх иногда может помешать нам действовать.
+- He felt a sudden fear. — Он почувствовал внезапный страх.
+- She has a fear of heights. — У нее страх высоты.
+- Fear of failure held him back. — Страх неудачи сдерживал его.
 
 ## ✅ зеркало → mirror
 
-RU → EN · /ˈmɪrə/ · существительное · 0.92 с
+gemini-3.1-flash-lite · RU → EN · /ˈmɪrə/ · существительное · 0.95 с
 
-Варианты: looking glass
+Варианты: looking glass, reflecting surface
 
 - She looked at herself in the mirror. — Она посмотрела на себя в зеркало.
-- Hang the mirror on the wall. — Повесьте зеркало на стену.
-- The calm lake was like a mirror. — Спокойное озеро было похоже на зеркало.
+- Check your side mirrors before changing lanes. — Проверьте боковые зеркала перед перестроением.
+- The lake was a perfect mirror of the sky. — Озеро было идеальным зеркалом неба.
 
 ## ✅ сосед → neighbor
 
-RU → EN · /ˈneɪbə/ · существительное · 1.03 с
+gemini-3.1-flash-lite · RU → EN · /ˈneɪbə/ · существительное · 1.18 с
 
-Варианты: neighbour, fellow resident, next-door neighbor
+Варианты: next-door neighbor, fellow, peer
 
-- My neighbor helped me fix my car. — Мой сосед помог мне починить машину.
-- She is a very friendly neighbor. — Она очень дружелюбная соседка.
-- We invited our new neighbors for dinner. — Мы пригласили наших новых соседей на ужин.
+- My neighbor is very friendly. — Мой сосед очень дружелюбный.
+- I live next door to my neighbor. — Я живу по соседству со своим соседом.
+- He is a good neighbor to have. — С ним хорошо быть соседями.
 
-## ✅ бросить → drop
+## ✅ бросить → to throw
 
-RU → EN · /drɒp/ · глагол · 1.59 с
+gemini-3.1-flash-lite · RU → EN · /θrəʊ/ · глагол · 2.12 с
 
-Варианты: throw, quit, abandon, give up
+Варианты: to quit, to abandon, to drop, to give up
 
-- Be careful not to drop my phone. — Будь осторожен, не урони мой телефон.
-- He decided to quit smoking last month. — Он решил бросить курить в прошлом месяце.
-- She had to drop out of university. — Ей пришлось бросить учебу в университете.
+- He decided to throw the ball. — Он решил бросить мяч.
+- I want to quit smoking. — Я хочу бросить курить.
+- Don't abandon your dreams. — Не бросай свои мечты.
+- ⚠︎ в примере не найдено слово: Don't abandon your dreams.
 
 ## ✅ разработчик → developer
 
-RU → EN · /dɪˈveləpə(r)/ · существительное · 1.73 с
+gemini-3.1-flash-lite · RU → EN · /dɪˈveləpə/ · существительное · 1.41 с
 
-Варианты: programmer, software engineer, coder, creator
+Варианты: programmer, coder, software engineer
 
+- He is a software developer. — Он разработчик программного обеспечения.
+- The developer fixed the bug. — Разработчик исправил ошибку.
 - She works as a web developer. — Она работает веб-разработчиком.
-- The game developer released a new patch. — Разработчик игры выпустил новый патч.
-- He is a lead software developer. — Он ведущий разработчик программного обеспечения.
 
 ## ✅ база данных → database
 
-RU → EN · /ˈdeɪtəbeɪs/ · существительное · 1.64 с
+gemini-3.1-flash-lite · RU → EN · /ˈdeɪtəbeɪs/ · существительное · 1.13 с
 
-Варианты: data bank, datastore
+Варианты: data bank, db
 
-- The company stores all customer information in a secure database. — Компания хранит всю информацию о клиентах в защищенной базе данных.
-- You need a password to access the central database. — Вам нужен пароль для доступа к центральной базе данных.
-- We are migrating our legacy system to a new database. — Мы переносим нашу устаревшую систему в новую базу данных.
+- The company stores all records in a secure database. — Компания хранит все записи в защищенной базе данных.
+- We need to update the customer database. — Нам нужно обновить базу данных клиентов.
+- The information is retrieved from a central database. — Информация извлекается из центральной базы данных.
 
 ## ✅ запрос → request
 
-RU → EN · /rɪˈkwɛst/ · существительное · 1.09 с
+gemini-3.1-flash-lite · RU → EN · /rɪˈkwest/ · существительное · 1.45 с
 
-Варианты: query, demand, claim, petition
+Варианты: query, inquiry, demand, application
 
-- We received a special request from a client. — Мы получили особый запрос от клиента.
-- The search query gave too many results. — Поисковый запрос выдал слишком много результатов.
-- His request for information was ignored. — Его запрос информации был проигнорирован.
+- He made a formal request for information. — Он сделал официальный запрос на получение информации.
+- The database returned a search query. — База данных вернула поисковый запрос.
+- We are processing your request now. — Мы сейчас обрабатываем ваш запрос.
 
 ## ✅ ошибка → mistake
 
-RU → EN · /mɪˈsteɪk/ · существительное · 1.14 с
+gemini-3.1-flash-lite · RU → EN · /mɪˈsteɪk/ · существительное · 1.07 с
 
 Варианты: error, fault, blunder, slip
 
-- It was a big mistake to trust him. — Доверять ему было большой ошибкой.
-- Everyone makes mistakes sometimes. — Все иногда совершают ошибки.
-- I corrected a spelling mistake in the text. — Я исправил орфографическую ошибку в тексте.
+- I made a mistake in the calculation. — Я допустил ошибку в расчетах.
+- It was a big mistake to trust him. — Было большой ошибкой доверять ему.
+- There is a spelling mistake in this word. — В этом слове есть орфографическая ошибка.
 
 ## ✅ сдаваться → give up
 
-RU → EN · /ɡɪv ʌp/ · фразовый глагол · 1.15 с
+gemini-3.1-flash-lite · RU → EN · /ɡɪv ʌp/ · фразовый глагол · 2.11 с
 
-Варианты: surrender, yield, throw in the towel, quit
+Варианты: surrender, yield, quit, give in
 
-- Never give up on your dreams. — Никогда не отказывайтесь от своих мечт.
-- The enemy forces had to give up. — Вражеские силы были вынуждены сдаться.
-- Don't give up so easily. — Не сдавайся так легко.
+- Never give up on your dreams. — Никогда не отказывайся от своих мечтаний.
+- The soldiers had to give up. — Солдаты были вынуждены сдаться.
+- I give up, tell me the answer. — Я сдаюсь, скажи мне ответ.
 
 ## ✅ с нетерпением ждать → look forward to
 
-RU → EN · /lʊk ˈfɔːwəd tuː/ · фразовый глагол · 1.24 с
+gemini-3.1-flash-lite · RU → EN · /lʊk ˈfɔːwəd tuː/ · фразовый глагол · 2.28 с
 
-Варианты: await, anticipate, wait eagerly, can't wait
+Варианты: can't wait, anticipate, eagerly await
 
-- I look forward to hearing from you soon. — Я с нетерпением жду вашего ответа.
-- We are looking forward to our vacation. — Мы с нетерпением ждем нашего отпуска.
-- Children always look forward to Christmas. — Дети всегда с нетерпением ждут Рождества.
+- I look forward to hearing from you. — С нетерпением жду вашего ответа.
+- We look forward to meeting you soon. — Мы с нетерпением ждем скорой встречи с вами.
+- I am looking forward to the holidays. — Я с нетерпением жду праздников.
 
 ## ✅ ладить → get along
 
-RU → EN · /ɡɛt əˈlɒŋ/ · фразовый глагол · 1.38 с
+gemini-3.1-flash-lite · RU → EN · /ɡet əˈlɒŋ/ · фразовый глагол · 1.07 с
 
-Варианты: get on, agree, harmonize, cooperate
+Варианты: get on, be on good terms, cooperate
 
-- Do you get along with your neighbours? — Ты ладишь со своими соседями?
-- The two brothers rarely get along. — Эти два брата редко ладят друг с другом.
-- We always get along very well together. — Мы всегда отлично ладим друг с другом.
+- We get along very well. — Мы очень хорошо ладим.
+- Do you get along with your brother? — Ты ладишь со своим братом?
+- They don't get along at all. — Они совсем не ладят.
 
 ## ✅ выяснить → find out
 
-RU → EN · /faɪnd aʊt/ · фразовый глагол · 1.34 с
+gemini-3.1-flash-lite · RU → EN · /faɪnd aʊt/ · фразовый глагол · 0.88 с
 
-Варианты: figure out, clarify, discover, ascertain
+Варианты: ascertain, figure out, determine, clarify
 
 - I need to find out the truth. — Мне нужно выяснить правду.
-- Can you find out when the train leaves? — Можешь выяснить, когда отправляется поезд?
-- We will soon find out what happened. — Мы скоро выясним, что произошло.
+- Did you find out when the train leaves? — Ты выяснил, когда уходит поезд?
+- We will find out the results tomorrow. — Мы выясним результаты завтра.
 
 ## ✅ кстати → by the way
 
-RU → EN · /baɪ ðə weɪ/ · вводная фраза · 1.30 с
+gemini-3.1-flash-lite · RU → EN · /baɪ ðə weɪ/ · наречие · 1.04 с
 
-Варианты: incidentally, by the by, speaking of which, btw
+Варианты: incidentally, as a matter of fact, apropos, speaking of which
 
-- By the way, did you see my keys? — Кстати, ты не видел мои ключи?
-- That movie was great, and by the way, very funny. — Этот фильм был отличным и, кстати, очень смешным.
-- By the way, I am leaving tomorrow. — Кстати говоря, я уезжаю завтра.
+- By the way, did you see him? — Кстати, ты его видел?
+- By the way, I like your new car. — Кстати, мне нравится твоя новая машина.
+- That reminds me, by the way. — Кстати, это напомнило мне об этом.
 
-## ✅ проще простого → a piece of cake
+## ✅ проще простого → easy as pie
 
-RU → EN · /ə piːs əv keɪk/ · фразеологизм · 1.47 с
+gemini-3.1-flash-lite · RU → EN · /ˌiːzi əz ˈpaɪ/ · идиома · 1.97 с
 
-Варианты: as easy as pie, child's play, very easy, easy peasy
+Варианты: piece of cake, a breeze, child's play, dead easy
 
-- The math exam was a piece of cake. — Экзамен по математике был проще простого.
-- Don't worry, changing a tire is a piece of cake. — Не беспокойся, поменять шину — проще простого.
-- Learning the basics of the game is a piece of cake. — Выучить основы этой игры проще простого.
+- Fixing this computer is easy as pie. — Починить этот компьютер — проще простого.
+- The exam was easy as pie for her. — Экзамен был для неё проще простого.
+- Getting there is easy as pie. — Добраться туда — проще простого.
 
 ## ✅ тем не менее → nevertheless
 
-RU → EN · /ˌnevəðəˈles/ · наречие · 1.01 с
+gemini-3.1-flash-lite · RU → EN · /ˌnevəðəˈles/ · наречие · 2.62 с
 
 Варианты: nonetheless, however, yet, still
 
-- It was raining; nevertheless, we went for a walk. — Шел дождь; тем не менее, мы пошли на прогулку.
-- She was tired, but nevertheless she finished the report. — Она устала, но тем не менее закончила отчет.
-- The task was difficult, nevertheless he succeeded. — Задача была сложной, тем не менее он преуспел.
+- It was raining; nevertheless, we went out. — Шел дождь, тем не менее мы вышли.
+- The plan is risky; nevertheless, it might work. — План рискованный, тем не менее он может сработать.
+- He was tired, but nevertheless he kept working. — Он устал, но тем не менее продолжал работать.
 
 ## ✅ белка → squirrel
 
-RU → EN · /ˈskwɪrəl/ · существительное · 1.18 с
+gemini-3.1-flash-lite · RU → EN · /ˈskwɪrəl/ · существительное · 2.15 с
 
-Варианты: chipmunk, flying squirrel, red squirrel
+Варианты: sciurid
 
-- A squirrel climbed up the oak tree. — Белка забралась на дуб.
-- The squirrel hid nuts in the ground. — Белка спрятала орехи в земле.
-- We saw a cute little squirrel in the park. — Мы видели милую маленькую белку в парке.
+- A squirrel climbed up the tree. — Белка залезла на дерево.
+- The squirrel is hiding nuts for winter. — Белка прячет орехи на зиму.
+- I saw a cute squirrel in the park. — Я видел милую белку в парке.
 
 ## ✅ счастье → happiness
 
-RU → EN · /ˈhæpɪnəs/ · существительное · 1.78 с
+gemini-3.1-flash-lite · RU → EN · /ˈhæpinəs/ · существительное · 0.91 с
 
-Варианты: bliss, joy, felicity, fortune
+Варианты: joy, bliss, felicity, luck
 
-- Money cannot buy true happiness. — Деньги не могут купить настоящее счастье.
-- She smiled with pure happiness. — Она улыбнулась от чистейшего счастья.
-- His children are his greatest happiness. — Его дети — его величайшее счастье.
+- Money cannot buy happiness. — Деньги не могут купить счастье.
+- She burst into tears of happiness. — Она расплакалась от счастья.
+- I wish you nothing but happiness. — Желаю тебе только счастья.
 
 ## ✅ уверенный → confident
 
-RU → EN · /ˈkɒnfɪdənt/ · прилагательное · 1.43 с
+gemini-3.1-flash-lite · RU → EN · /ˈkɒnfɪdənt/ · прилагательное · 1.48 с
 
-Варианты: sure, certain, assured, self-confident
+Варианты: sure, certain, self-assured, convinced
 
-- She felt confident about her exam results. — Она была уверена в результатах своего экзамена.
-- He spoke with a confident voice. — Он говорил уверенным голосом.
-- We are confident that we will win. — Мы уверены, что выиграем.
+- She is a confident speaker. — Она уверенный оратор.
+- I am confident that we will win. — Я уверен, что мы победим.
+- He gave a confident smile. — Он уверенно улыбнулся.
 
 ## ✅ навык → skill
 
-RU → EN · /skɪl/ · существительное · 1.08 с
+gemini-3.1-flash-lite · RU → EN · /skɪl/ · существительное · 1.10 с
 
-Варианты: ability, proficiency, expertise, craft
+Варианты: ability, proficiency, knack, expertise
 
-- Learning to code is a valuable skill. — Умение программировать — это ценный навык.
-- She has great communication skills. — У нее отличные навыки общения.
-- .Practice every day to improve your skills. — Практикуйтесь каждый день, чтобы улучшить свои навыки.
+- She has a great skill for languages. — У неё отличные способности к языкам.
+- Driving is a useful life skill. — Вождение — это полезный жизненный навык.
+- He developed his writing skills over time. — Со временем он развил свои писательские навыки.
 
-## ✅ собеседование → interview
+## ✅ собеседование → job interview
 
-RU → EN · /ˈɪntəvjuː/ · существительное · 1.06 с
+gemini-3.1-flash-lite · RU → EN · /ˈdʒɒb ˌɪntəvjuː/ · существительное · 2.88 с
 
-Варианты: job interview, screening, audition
+Варианты: interview, job talk
 
-- I have a job interview tomorrow morning. — У меня завтра утром собеседование.
-- She was nervous before the interview. — Она нервничала перед собеседованием.
-- He passed the interview and got the job. — Он прошел собеседование и получил работу.
+- I have a job interview tomorrow. — У меня завтра собеседование.
+- She prepared well for the interview. — Она хорошо подготовилась к собеседованию.
+- The interview went very well. — Собеседование прошло очень хорошо.
 
 ## ✅ зарплата → salary
 
-RU → EN · /ˈsæləri/ · существительное · 1.02 с
+gemini-3.1-flash-lite · RU → EN · /ˈsæləri/ · существительное · 1.37 с
 
-Варианты: wage, pay, earnings, income
+Варианты: wages, pay, earnings, income
 
-- She receives a high salary. — Она получает высокую зарплату.
-- We get our salary on the last Friday of every month. — Мы получаем зарплату в последнюю пятницу каждого месяца.
-- He is looking for a job with a better salary. — Он ищет работу с лучшей зарплатой.
+- She gets a high salary. — Она получает высокую зарплату.
+- His salary was increased last month. — В прошлом месяце ему повысили зарплату.
+- I am waiting for my salary. — Я жду свою зарплату.
 
-## ✅ успеть → have time
+## ✅ успеть → to be in time
 
-RU → EN · /hæv taɪm/ · глагол · 1.59 с
+gemini-3.1-flash-lite · RU → EN · /biː ɪn taɪm/ · глагол · 1.11 с
 
-Варианты: be in time, manage, make it, catch
+Варианты: to manage, to make it, to have time
 
-- I hope we have time to finish this today. — Я надеюсь, мы успеем закончить это сегодня.
-- Will you have time to catch the train? — Ты успеешь на поезд?
-- She managed to do everything before the deadline. — Она успела сделать всё до дедлайна.
+- Will we be in time for the train? — Мы успеем на поезд?
+- I managed to finish the report on time. — Я успел закончить отчет вовремя.
+- Don't worry, we'll make it. — Не волнуйся, мы успеем.
+- ⚠︎ в примере не найдено слово: Will we be in time for the train?
+- ⚠︎ в примере не найдено слово: Don't worry, we'll make it.
 

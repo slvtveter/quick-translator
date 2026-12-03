@@ -52,6 +52,8 @@ public struct TranslationResult: Codable, Hashable, Sendable {
     /// Примеры всегда на английском с переводом на русский.
     public var examples: [Example]
     public var provider: String
+    /// Какая модель ответила (для провайдера gemini).
+    public var model: String?
     /// Почему ответил запасной переводчик, а не Gemini.
     public var fallbackReason: String?
 

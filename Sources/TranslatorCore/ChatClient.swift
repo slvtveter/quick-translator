@@ -2,8 +2,14 @@ import Foundation
 
 /// Диалог с Gemini о только что переведённом слове. Ответ приходит кусками (SSE-стрим).
 public struct ChatClient: Sendable {
-    /// Сначала модель поумнее; если она перегружена (503) или упёрлась в лимит (429) — lite.
-    public static let defaultModels = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+    /// Сначала модель поумнее; если она в лимите или перегружена — следующая. У каждой свой лимит.
+    public static let defaultModels = [
+        "gemini-3-flash-preview",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+    ]
 
     public var apiKey: String
     public var models: [String]
@@ -48,8 +54,9 @@ public struct ChatClient: Sendable {
         AsyncThrowingStream { continuation in
             let task = Task {
                 var lastError: Error = TranslateError.badResponse("нет моделей")
-                for (index, model) in models.enumerated() {
-                    let isLast = index == models.count - 1
+                let available = models.filter { !ModelCooldown.shared.isCoolingDown($0) }
+                for (index, model) in available.enumerated() {
+                    let isLast = index == available.count - 1
                     let progress = StreamProgress()
                     do {
                         try await streamOnce(model: model, quickTimeout: !isLast, messages: messages, word: word,
@@ -58,6 +65,9 @@ public struct ChatClient: Sendable {
                         return
                     } catch {
                         lastError = error
+                        if let seconds = ModelCooldown.cooldown(after: error) {
+                            ModelCooldown.shared.mark(model, for: seconds)
+                        }
                         // Переключаемся на следующую модель, только если эта ещё ничего не прислала
                         // и проблема в перегрузке, лимите или долгом молчании.
                         if progress.yielded || isLast || !Self.shouldTryNextModel(after: error) { break }
@@ -76,7 +86,7 @@ public struct ChatClient: Sendable {
     static func shouldTryNextModel(after error: Error) -> Bool {
         switch error {
         case TranslateError.rateLimited: return true
-        case TranslateError.http(let code, _): return [500, 502, 503, 504].contains(code)
+        case TranslateError.http(let code, _): return code == 400 || code == 404 || code >= 500
         case let urlError as URLError: return urlError.code == .timedOut
         default: return false
         }
@@ -114,7 +124,7 @@ public struct ChatClient: Sendable {
             for try await byte in bytes { data.append(byte) }
             let message = GeminiClient.errorMessage(from: data)
             if status == 429 {
-                throw TranslateError.rateLimited(retryAfter: GeminiClient.retryDelay(in: message) ?? 30)
+                throw TranslateError.rateLimited(retryAfter: ModelCooldown.retryDelay(in: message) ?? 60)
             }
             throw TranslateError.http(status, message)
         }

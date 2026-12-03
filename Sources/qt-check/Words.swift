@@ -49,7 +49,7 @@ let englishCases: [Case] = [
     Case(input: "look forward to", expected: ["с нетерпением", "ждать"]),
     Case(input: "take off", expected: ["взлет", "взлёт", "снима", "снять"]),
     Case(input: "get along", expected: ["ладить", "уживат"]),
-    Case(input: "break down", expected: ["слома", "слом", "разруш", "разбит", "поломк", "расстро"]),
+    Case(input: "break down", expected: ["лома", "слома", "слом", "разруш", "разбит", "поломк", "расстро"]),
     Case(input: "figure out", expected: ["выясн", "понять", "разобрат"]),
     Case(input: "by the way", expected: ["кстати", "между прочим"]),
     Case(input: "piece of cake", expected: ["проще простого", "пустяк", "легкотн", "раз плюнуть", "пирог"]),

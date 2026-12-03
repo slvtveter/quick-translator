@@ -1,25 +1,36 @@
 import Foundation
 
-/// Gemini → при сбое повтор → запасной Google Translate. Ответы Gemini кэшируются в базе.
+/// Кэш → цепочка моделей Gemini на одном ключе → запасной Google Translate.
+/// У каждой модели свой бесплатный лимит (в минуту и в сутки), поэтому, когда одна
+/// упирается в лимит или перегружена, сразу берём следующую.
 public final class Translator: @unchecked Sendable {
+    /// Порядок: быстрые и точные первыми, Gemma — с самым большим лимитом — в запасе.
+    public static let defaultModels = [
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-3-flash-preview",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it",
+    ]
+
     public var store: WordStore?
-    public var model: String
+    public var models: [String]
     public var retries: Int
     public var useFallback: Bool
-    /// Сколько секунд можно ждать, если Gemini упёрся в лимит. В приложении 0: сразу отвечает Google.
+    /// Сколько секунд можно ждать, если все модели в лимите. В приложении 0: сразу отвечает Google.
     public var maxRateLimitWait: TimeInterval
     private let keyProvider: () -> String?
 
     public init(
         store: WordStore?,
-        model: String = GeminiClient.defaultModel,
+        models: [String] = Translator.defaultModels,
         retries: Int = 1,
         useFallback: Bool = true,
         maxRateLimitWait: TimeInterval = 0,
         keyProvider: @escaping () -> String? = APIKeyStore.load
     ) {
         self.store = store
-        self.model = model
+        self.models = models
         self.retries = retries
         self.useFallback = useFallback
         self.maxRateLimitWait = maxRateLimitWait
@@ -37,25 +48,26 @@ public final class Translator: @unchecked Sendable {
 
         var lastError: Error = TranslateError.noApiKey
         if let key = keyProvider() {
-            let client = GeminiClient(apiKey: key, model: model)
-            attempts: for attempt in 0...retries {
-                do {
-                    let result = try await client.translate(text, direction: direction)
-                    store?.cache(result)
-                    return result
-                } catch {
-                    lastError = error
-                    guard attempt < retries else { break }
-                    switch error {
-                    case TranslateError.rateLimited(let delay):
-                        guard delay <= maxRateLimitWait else { break attempts }
-                        try await Task.sleep(nanoseconds: UInt64((delay + 1) * 1_000_000_000))
-                    case TranslateError.http(let code, _) where ![500, 502, 503, 504].contains(code):
-                        break attempts
-                    default:
-                        try await Task.sleep(nanoseconds: UInt64(attempt + 1) * 1_000_000_000)
+            let cooldown = ModelCooldown.shared
+            for round in 0...retries {
+                for model in models where !cooldown.isCoolingDown(model) {
+                    do {
+                        let result = try await GeminiClient(apiKey: key, model: model, timeout: 10)
+                            .translate(text, direction: direction)
+                        store?.cache(result)
+                        return result
+                    } catch is CancellationError {
+                        throw CancellationError()
+                    } catch {
+                        lastError = error
+                        if let seconds = ModelCooldown.cooldown(after: error) {
+                            cooldown.mark(model, for: seconds)
+                        }
                     }
                 }
+                let wait = cooldown.soonest(of: models)
+                guard round < retries, wait <= maxRateLimitWait else { break }
+                try await Task.sleep(nanoseconds: UInt64((wait + 0.5) * 1_000_000_000))
             }
         }
 
