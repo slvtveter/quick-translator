@@ -31,7 +31,55 @@ public struct GoogleFallback: Sendable {
         func start() { lock.withLock { until = Date().addingTimeInterval(300) } }
     }
 
+    /// Прогрев: открываем TLS-соединение заранее, в той же сессии, через которую потом идут переводы
+    /// (у URLSession.shared свой пул соединений, его прогрев этой сессии не помогает).
+    public static func warmUp() async {
+        var request = URLRequest(url: URL(string: "https://translate.googleapis.com/")!, timeoutInterval: 5)
+        request.httpMethod = "HEAD"
+        _ = try? await session.data(for: request)
+    }
+
+    /// Один и тот же текст запрашивают дважды: быстрый предпросмотр в AppModel и запасной путь
+    /// в Translator, если Gemini не ответил. Второй вызов получает уже идущий или готовый запрос,
+    /// а не ждёт сеть ещё раз (на плохом Wi-Fi это до 10 с).
+    private static let recent = Recent()
+
+    private final class Recent: @unchecked Sendable {
+        private let lock = NSLock()
+        private var tasks: [String: (task: Task<TranslationResult, Error>, at: Date)] = [:]
+        private let ttl: TimeInterval = 60
+
+        func task(for key: String, make: () -> Task<TranslationResult, Error>) -> Task<TranslationResult, Error> {
+            lock.withLock {
+                let now = Date()
+                tasks = tasks.filter { now.timeIntervalSince($0.value.at) < ttl }
+                if let entry = tasks[key] { return entry.task }
+                let task = make()
+                tasks[key] = (task, now)
+                return task
+            }
+        }
+
+        func remove(_ key: String, task: Task<TranslationResult, Error>) {
+            lock.withLock { if tasks[key]?.task == task { tasks[key] = nil } }
+        }
+    }
+
     public func translate(_ text: String, direction: Direction) async throws -> TranslationResult {
+        let key = "\(direction.rawValue)|\(text)"
+        let task = Self.recent.task(for: key) {
+            Task { try await Self.fetch(text, direction: direction) }
+        }
+        do {
+            return try await task.value
+        } catch {
+            // Ошибку не запоминаем: следующий вызов пойдёт в сеть заново.
+            Self.recent.remove(key, task: task)
+            throw error
+        }
+    }
+
+    private static func fetch(_ text: String, direction: Direction) async throws -> TranslationResult {
         guard !Self.backoff.isActive else { throw TranslateError.http(429, "Google Translate") }
         var components = URLComponents(string: "https://translate.googleapis.com/translate_a/single")!
         components.queryItems = [

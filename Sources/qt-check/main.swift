@@ -259,6 +259,12 @@ case "fallback":
     let r = try await offline.translate("weather")
     precondition(r.provider == "google" && hasCyrillic(r.translation), "без ключа должен сработать запасной перевод")
     print("fallback: OK (без ключа → Google: weather → \(r.translation))")
+    // Повторный запрос того же текста (предпросмотр + запасной путь) не должен идти в сеть.
+    let t1 = Date()
+    let again = try await offline.translate("weather")
+    let repeatTime = Date().timeIntervalSince(t1)
+    precondition(again.translation == r.translation && repeatTime < 0.05, "повтор должен браться из идущего/готового запроса")
+    print(String(format: "fallback dedupe: OK (повтор за %.0f мс)", repeatTime * 1000))
 case "chat":
     let parts = args.dropFirst().joined(separator: " ").components(separatedBy: "::").map { $0.trimmingCharacters(in: .whitespaces) }
     guard parts.count >= 2, let key = APIKeyStore.load() else { print("usage: qt-check chat <слово> :: <вопрос>"); exit(2) }

@@ -57,11 +57,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         // Прогреваем соединения, чтобы первый перевод не ждал TLS.
-        Task.detached {
-            for host in ["https://generativelanguage.googleapis.com/", "https://translate.googleapis.com/"] {
-                var request = URLRequest(url: URL(string: host)!)
-                request.httpMethod = "HEAD"
-                _ = try? await URLSession.shared.data(for: request)
+        // После сна Mac старые соединения мертвы (часто и Wi-Fi уже другой), поэтому греем и после пробуждения.
+        Task.detached { await Translator.warmUp() }
+        NSWorkspace.shared.notificationCenter.addObserver(
+            forName: NSWorkspace.didWakeNotification, object: nil, queue: .main
+        ) { _ in
+            Task.detached {
+                // Даём Wi-Fi пару секунд переподключиться.
+                try? await Task.sleep(nanoseconds: 3_000_000_000)
+                await Translator.warmUp()
             }
         }
 
